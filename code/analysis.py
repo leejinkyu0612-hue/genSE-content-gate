@@ -43,11 +43,11 @@ def align(ref, hyp):
     return int(D[n, m]), matched
 
 def load_asr(fn):
+    import glob
     d = {}
-    p = os.path.join(DATA, fn)
-    if not os.path.exists(p): return d
-    for l in open(p, encoding='utf-8'):
-        r = json.loads(l); d[r['key']] = r['text']
+    for p in sorted(glob.glob(os.path.join(DATA, fn.replace('.jsonl', '*.jsonl')))):
+        for l in open(p, encoding='utf-8'):
+            r = json.loads(l); d[r['key']] = r['text']
     return d
 
 def boot_ci(values_by_cluster, stat=np.mean):
@@ -204,3 +204,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

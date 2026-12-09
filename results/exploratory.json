@@ -1,0 +1,58 @@
+{
+ "length_ratio": {
+  "dfn3": {
+   "mean_ratio_all": 0.996963962131346,
+   "mean_ratio_altered": 0.9819422278401405,
+   "share_altered_shorter20": 0.06521739130434782,
+   "n_altered": 46
+  },
+  "null": {
+   "mean_ratio_all": 0.9995636614617515,
+   "mean_ratio_altered": 1.0,
+   "share_altered_shorter20": 0.0,
+   "n_altered": 1
+  },
+  "re_denoise": {
+   "mean_ratio_all": 1.001336494119897,
+   "mean_ratio_altered": 1.0189888300999412,
+   "share_altered_shorter20": 0.0,
+   "n_altered": 9
+  },
+  "re_enhance": {
+   "mean_ratio_all": 1.1794370358946364,
+   "mean_ratio_altered": 1.3017818081755843,
+   "share_altered_shorter20": 0.11971830985915492,
+   "n_altered": 142
+  },
+  "voicefixer": {
+   "mean_ratio_all": 1.003371526815441,
+   "mean_ratio_altered": 1.0063522659715265,
+   "share_altered_shorter20": 0.011904761904761904,
+   "n_altered": 84
+  }
+ },
+ "cpu_vs_gpu": {
+  "n": 98,
+  "identical": 0.7755102040816326,
+  "mean_token_diff": 0.021776660112257512,
+  "max_token_diff": 0.2222222222222222
+ },
+ "rtf_cpu": {
+  "re_denoise": {
+   "n": 240,
+   "rtf_median": 0.5842633406798905,
+   "rtf_p10": 0.439284904562027
+  },
+  "re_enhance": {
+   "n": 240,
+   "rtf_median": 5.814675207567714,
+   "rtf_p10": 3.33972049689441
+  },
+  "voicefixer": {
+   "n": 240,
+   "rtf_median": 2.664249027952921,
+   "rtf_p10": 2.1077606338615515
+  },
+  "dfn3_note": "dfn3 done 240 files in 1350.5124492 s"
+ }
+}

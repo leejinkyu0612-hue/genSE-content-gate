@@ -13,7 +13,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--model', required=True); ap.add_argument('--dirs', nargs='+', required=True)
     ap.add_argument('--out', required=True); ap.add_argument('--threads', type=int, default=10)
-    ap.add_argument('--compute_type', default='int8'); ap.add_argument('--shard', type=int, default=0); ap.add_argument('--nshards', type=int, default=1)
+    ap.add_argument('--compute_type', default='int8'); ap.add_argument('--device', default='cpu'); ap.add_argument('--shard', type=int, default=0); ap.add_argument('--nshards', type=int, default=1)
     a = ap.parse_args()
     outp = os.path.join(DATA, a.out)
     done = set()
@@ -21,7 +21,9 @@ def main():
         for l in open(outp, encoding='utf-8'):
             try: done.add(json.loads(l)['key'])
             except Exception: pass
-    m = WhisperModel(a.model, device='cpu', compute_type=a.compute_type, cpu_threads=a.threads, num_workers=1)
+    if a.device == 'cuda' and os.environ.get('SE_CUDA_DLL'):
+        os.environ['PATH'] = os.environ['SE_CUDA_DLL'] + os.pathsep + os.environ['PATH']
+    m = WhisperModel(a.model, device=a.device, compute_type=a.compute_type, cpu_threads=a.threads, num_workers=1)
     files = []
     for d in a.dirs:
         files += sorted(glob.glob(os.path.join(DATA, d, '*.wav')))
@@ -37,9 +39,10 @@ def main():
             segs, info = m.transcribe(f, language=lang, beam_size=1, best_of=1, temperature=0.0,
                                       condition_on_previous_text=False, vad_filter=False, without_timestamps=True)
             text = ' '.join(s.text.strip() for s in segs).strip()
-            fo.write(json.dumps(dict(key=key, text=text, sec=round(time.time() - t0, 3), model=a.model), ensure_ascii=False) + '\n'); fo.flush()
+            fo.write(json.dumps(dict(key=key, text=text, sec=round(time.time() - t0, 3), model=a.model, device=a.device, compute_type=a.compute_type), ensure_ascii=False) + '\n'); fo.flush()
 
 if __name__ == '__main__':
     main()
+
 
 
