@@ -1,0 +1,172 @@
+{
+ "null2": {
+  "alt10": 0.0125,
+  "mean_ier": 0.005664795405832848,
+  "gate_p95": 0.1329999999999995,
+  "gate_mean": 0.028058173062020193,
+  "null1_gate_p95": 0.10055555555555537
+ },
+ "calib_null2": {
+  "tau": {
+   "en": 0.1111111111111111,
+   "ko": 0.20099999999999996
+  },
+  "coverage": 0.6666666666666666,
+  "residual": 0.040625,
+  "recall": 0.9007633587786259,
+  "kept": 0.3693640883152954
+ },
+ "calib_null12": {
+  "tau": {
+   "en": 0.1111111111111111,
+   "ko": 0.1724137931034483
+  },
+  "coverage": 0.6375,
+  "residual": 0.03594771241830065,
+  "recall": 0.916030534351145,
+  "kept": 0.33520757263773354
+ },
+ "cascade": {
+  "order": [
+   "re_enhance",
+   "voicefixer",
+   "dfn3",
+   "re_denoise"
+  ],
+  "all": {
+   "altered": 0.041666666666666664,
+   "mean_dovrl": 0.5097020716771772,
+   "share_input": 0.13333333333333333,
+   "chosen": {
+    "re_enhance": 81,
+    "re_denoise": 59,
+    "voicefixer": 40,
+    "input": 32,
+    "dfn3": 28
+   }
+  },
+  "odd_half": {
+   "altered": 0.058333333333333334,
+   "mean_dovrl": 0.6174332397189545
+  },
+  "P1_max_ovrl": {
+   "altered": 0.5208333333333334,
+   "mean_dovrl": 1.209440330010985
+  },
+  "best_single_safe": {
+   "system": "re_denoise",
+   "altered": 0.0375,
+   "mean_dovrl": 0.4067035853995456
+  }
+ },
+ "false_reject": {
+  "n_rejected": 413,
+  "share_unaltered_among_rejected": 0.3559322033898305,
+  "mean_dovrl_unaltered_rejected": 1.0359747743136825,
+  "by_system": {
+   "dfn3": {
+    "rejected": 96,
+    "unaltered": 54
+   },
+   "re_denoise": {
+    "rejected": 33,
+    "unaltered": 29
+   },
+   "re_enhance": {
+    "rejected": 159,
+    "unaltered": 19
+   },
+   "voicefixer": {
+    "rejected": 125,
+    "unaltered": 45
+   }
+  }
+ },
+ "clopper": {
+  "0/30": [
+   0.0,
+   0.11570330822202779
+  ],
+  "30/30": [
+   0.8842966917779722,
+   1.0
+  ],
+  "29/30": [
+   0.8278305443665873,
+   0.9991564290733695
+  ],
+  "27/30": [
+   0.7347115495257919,
+   0.9788828629702774
+  ]
+ },
+ "w2v": {
+  "n": 600,
+  "n_by_system": {
+   "null": 120,
+   "dfn3": 120,
+   "re_denoise": 120,
+   "re_enhance": 120,
+   "voicefixer": 120
+  },
+  "er_in_by_lang": {
+   "en": 0.29442935707796386,
+   "ko": 0.3530034051376155
+  },
+  "alt_w_by_system": {
+   "dfn3": 0.38333333333333336,
+   "null": 0.23333333333333334,
+   "re_denoise": 0.25833333333333336,
+   "re_enhance": 0.7333333333333333,
+   "voicefixer": 0.6416666666666667
+  },
+  "alt_whisper_same_clips": {
+   "dfn3": 0.225,
+   "null": 0.0,
+   "re_denoise": 0.05,
+   "re_enhance": 0.5916666666666667,
+   "voicefixer": 0.38333333333333336
+  },
+  "agreement": {
+   "dfn3": 0.7416666666666667,
+   "null": 0.7666666666666667,
+   "re_denoise": 0.725,
+   "re_enhance": 0.8083333333333333,
+   "voicefixer": 0.625
+  },
+  "kappa_enh": 0.45171339563862933,
+  "gate_auc_vs_w2v": 0.8799482602958539,
+  "gate_auc_vs_whisper_same": 0.9398989898989899,
+  "by_lang": {
+   "dfn3|en": 0.3,
+   "dfn3|ko": 0.4666666666666667,
+   "null|en": 0.26666666666666666,
+   "null|ko": 0.2,
+   "re_denoise|en": 0.21666666666666667,
+   "re_denoise|ko": 0.3,
+   "re_enhance|en": 0.6833333333333333,
+   "re_enhance|ko": 0.7833333333333333,
+   "voicefixer|en": 0.5666666666666667,
+   "voicefixer|ko": 0.7166666666666667
+  }
+ },
+ "seed": {
+  "n": 24,
+  "alt_run_main": 0.7083333333333334,
+  "alt_run_seed1": 0.7083333333333334,
+  "label_agreement": 0.9166666666666666,
+  "mean_ier_main": 0.26529772783162536,
+  "mean_ier_seed1": 0.260108271780873,
+  "mean_between_run_transcript_diff": 0.41267326498732143,
+  "by_cond": {
+   "B": {
+    "main": 0.5833333333333334,
+    "seed1": 0.5
+   },
+   "N": {
+    "main": 0.8333333333333334,
+    "seed1": 0.9166666666666666
+   }
+  }
+ }
+}

@@ -1,0 +1,900 @@
+{"key": "inputs/en000_B.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUS ON CLASSICAL TEXTS AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 5.966, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en000_C0.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUSED ON CLASSICAL TEXT AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 2.448, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en000_N.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUS ON CLASSICAL TEXT AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 2.924, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en000_R.wav", "text": "NATURALIST AN PHILOSOPHERS OWIS ON LASSICAL CHECS AND IN PARTICULAR ON A VIA LATIN", "sec": 2.605, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en001_B.wav", "text": "THE FOURTH AREN'T JUST MAN GROWTH WILD THOUGH THEY INCLUDE SOME OF THE LAST REMAINING SANDS OF THE MIGHTY JUNGLES WHICH ONCE COVERED THE GANETIC PLAIN", "sec": 3.745, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en001_C0.wav", "text": "THE FORESTS AREN'T JUST MANGROVE SWAMPS THOUGH THEY INCLUDE SOME OF THE LAST REMAINING STANDS OF THE MIGHTY JUNGLES WHICH ONCE COVERED THE GANETIC PLAIN", "sec": 3.666, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en001_N.wav", "text": "THE FOREST AREN'T JUST MAN GROW WAD THE OD DANE WHO SOME OF THE LAST MANI DANS OF ALMIGHTY JUNGLES WO ONCE COVER T MAAGNETIC PAN", "sec": 3.842, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en001_R.wav", "text": "THE FOREST ARN US ABO SWA THO DALTO THE LASTWAES OF THE MIGHTY DEVILS TEHANT O GAN YEA QUEEN", "sec": 3.75, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en002_B.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATALAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 2.426, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en002_C0.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATALAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 2.603, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en002_N.wav", "text": "HOWEVER MOST SINS ARE INDICATED ONLY IN CATALAN BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL MODE", "sec": 2.653, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en002_R.wav", "text": "HOWEVER MOST BIS ARE INDICATED ONLY IN CANLAN BECAUSE IT I STABLISHED BY LAW IS THE FIRST OFFICIAL ANUAG", "sec": 2.572, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en003_B.wav", "text": "I LOST MY SISTER AND HER FRIEND AND ON MY WAY THERE WERE TWO DISABLED PEOPLE IN REAL CHAIRS PEOPLE JUST JUMPING OVER AND PUSHING THEM ARMAND VARSACI SAID", "sec": 3.743, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en003_C0.wav", "text": "I LOST MY SISTER AND HER FRIEND AND ON MY WAY THERE WERE TWO DISABLED PEOPLE IN WHEEL CHAIRS PEOPLE JUST JUMPING OVER AND PUSHING THEM ARMAND VERSACI SAID", "sec": 3.696, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en003_N.wav", "text": "I LOST MY SISTER AND HER FRIEND AND ON MY WAY THERE WERE TWO DISABLED PEOPLE IN TEL TEARS  PEOPLE JUST JUMPING OVER AND PUSHING ARMAN FOR SACHA SAL", "sec": 3.651, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en003_R.wav", "text": "I LOFTMY SISTER AND HER FRIEND AND ON MY WAY HERE WERE TOO BSY IN REAL CHAIRS PEOPLE JUST JUMPING OVER AND PUSHING HIM OR MA HER SAKE SAY", "sec": 3.57, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en004_B.wav", "text": "PREVIOUSLY RING TH E O JM SIMANO REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL WASIT AUDIBLE FROM HIS SHOP IN HIS GARAGE", "sec": 4.968, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en004_C0.wav", "text": "PREVIOUSLY RING C E O JM SIMONO REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL WASN'T AUDIBLE FROM HIS SHOP IN ITS GARAGE", "sec": 4.969, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en004_N.wav", "text": "O PREVIOUSLY RING C E O  JAM SIMON  REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL GOS AN AUDIBLE SERME SHOUTS AMIDS GARA", "sec": 4.941, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en004_R.wav", "text": "PREVIOUSLY RA C O J SUNO REMARKED THE COMPANY SERVAN WHEN THE SWIRROWSAU FROM HI SHOP IN HIS GARAGE", "sec": 4.796, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en005_B.wav", "text": "WOMEN SHOULD REALIZE THAT CULTURAL DIFFERENCES MAY RESULT IN WHAT THEY WOULD CONSIDER HARASSMENT AND IT IS NOT UNCOMMON TO BE FOLLOWED GRABBED BY THE ARM ET CETERA", "sec": 3.359, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en005_C0.wav", "text": "WOMEN SHOULD REALIZE THAT CULTURAL DIFFERENCES MAY RESULT IN WHAT THEY WOULD CONSIDER HARASSMENT AND IT IS NOT UNCOMMON TO BE FOLLOWED GRABBED BY THE ARM ET CETERA", "sec": 3.289, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en005_N.wav", "text": "WOMEN SHOULD REALIZE THAT COTUAL DIFFERENCES MAY RESOLT IN WHAT THEY A CONSIDERED A RASSMET AND IT IS NOT UNCOMMON TO BE FOLLOWED GRABBED BY THE ARM ET CETERA", "sec": 3.821, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en005_R.wav", "text": "WOMEN SHOULD REALIZE THAT COFUL DIFFERENCES MAY RESULT IN WHAT THEY WOCONSIDER FER RASMAIT IS NOT ACOMM TO BE FOLLOWED GRAD Y THE O ET CETERA", "sec": 4.155, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en006_B.wav", "text": "HIS ONE THOUSANDTH SAMPLES HA MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID CONKER ESTRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINNETH BOOK OF WORLD RECORD", "sec": 5.151, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en006_C0.wav", "text": "HIS ONE THOUSANDTH STAMP WAS THE MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID CONKER ESTRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINNIS BOOK OF WORLD RECORDS", "sec": 4.424, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en006_N.wav", "text": "THIS ONE THOUSANDTH STAMP WAS A MAGNIFICENT GREAT BOKS BY SWEDISH KINGS BY DAVID PONKER ESTRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINNIS BOOK OF WORLD RECORDS", "sec": 5.001, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en006_R.wav", "text": "HIS ONE THOUSAND STAMBS THE MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID POCKER ESTRAL AND TWO THOUSAND WHICH IS LISTEND IN THE GINIS BOOK OF WORLD RECORDS", "sec": 5.605, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en007_B.wav", "text": "SUCH THINGS HAVE BECOME SEPARATE DISCIPLINES WHICH FOCUS ON PROVIDING SOLUTIONS TO REAL LIFE PROBLEMS", "sec": 3.803, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en007_C0.wav", "text": "SUCH THINGS HAVE BECOME SEPARATE DISCIPLINES WHICH FOCUS ON PROVIDING SOLUTIONS TO REAL LIFE PROBLEMS", "sec": 3.368, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en007_N.wav", "text": "SUCH THINGS HAVE BECOME  SEPARATE DIFFICU WHICH TOOK UPON PROVIDING SOLUTIONS TO REL ITAM", "sec": 3.727, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en007_R.wav", "text": "SUCH THINGS HAVE BECOME SEVERA DISCIPLINES WHICH HOOK UPON ELIES ALLUGIONS TO THELIKE LAWS", "sec": 3.468, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en008_B.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USH JMES  TALL NINETEEN NINETY FIVE", "sec": 4.215, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en008_C0.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE JAMES TA NINETEEN NINETY FIVE", "sec": 4.089, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en008_N.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERMITTEN JANE TDALL NINETEEN NINETY FIVE", "sec": 4.21, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en008_R.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALISICTION ARE SUGGESTED AS IMPORTANT AND MORQATIONS FOR INEMANENS CHANGE IN TOLL NINETEEN NINETY FIVE", "sec": 3.684, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en009_B.wav", "text": "EVENTUALLY WOODEN WHEELS WERE REPLACED BY IRON WHEELS IN SEVENTEEN SIXTY SEVEN THE FIRST FULL IRON RAILS WERE INTRODUCED", "sec": 4.488, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en009_C0.wav", "text": "EVENTUALLY WOODEN WHEELS WERE REPLACED BY IRON WHEELS IN SEVENTEEN SIXTY SEVEN THE FIRST FULL IRON RAILS WERE INTRODUCED", "sec": 4.475, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en009_N.wav", "text": "EVENTUALLY WOODEN WHEELS WERE REPLACED BY IRON WHEELS IN SEVENTEEN SIXTY SEVEN THE FIRST FULL IRON RAILS WERE INTRODUCED THERE WERE  LARGS", "sec": 4.119, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en009_R.wav", "text": "ABET WOODEN WHEELS WERE REPLACED BY FIRE WHEELS IN SEVENTEEN SIXTY SEVEN THE FIRST FOL IRON RAILS WERE INTRODUCED", "sec": 4.203, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en010_B.wav", "text": "BUSH SPOKESMAN GORDON JONDRO CALLED NORTH COREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 4.148, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en010_C0.wav", "text": "BUSH SPOKESMAN GORDON GONDRO CALLED NORTH COREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 3.692, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en010_N.wav", "text": "BUSH SPOKESMEN GORDON JONDRO CALLED NORTH PAREAS PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE DEN NUCLEARIZATION OF THE PORIAN PENINSULA", "sec": 3.805, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en010_R.wav", "text": "BUSH BOLSMAN GORDAN JOHN RO CALLED  MERCHURIS PLEDGE AND MAJOR SETFOR THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEAZATION OF THE KOREAN PENINSULA", "sec": 3.957, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en011_B.wav", "text": "HER FIRST WAS THE SHAOM WHERE SHE EARNED A DID NOT FINISH IN HER FIRST RUN THIRTY SIX OF THE ONE HUNDRED SIXTEEN COMPETITORS HAD THE SAME RESULT IN THAT RACE", "sec": 3.734, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en011_C0.wav", "text": "HER FIRST WAS THE SHALOM WHERE SHE EARNED A DID NOT FINISH IN HER FIRST RUN THIRTY SIX OF THE ONE HUNDRED SIXTEEN COMPETITORS HAD THE SAME RESULT IN THAT RACE", "sec": 3.671, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en011_N.wav", "text": "HER FIRST OS O CHALON WHERE SHE PURINA DID NOT FINISH IN HER FIRST RUN THIRTY SIX OF THE ONE HUNDRED SIXTEEN COMPETITORS HAD THE SAME RESULT IN THAT RACE", "sec": 4.211, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en011_R.wav", "text": "HER FIRST WAS TO SHOW WHERE SHE URD AND DID NOT FINISH IN HER FIRST RON THIRTY SIX OF THE ONE HUNDRED SIXTEEN COMPETITORS HAD THE SAME RESULT IN THAT RACE", "sec": 4.851, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en012_B.wav", "text": "IN THI DYNAMIC TRANSPORT SHUTTLE EVERYONE I SHOW CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CARS", "sec": 3.359, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en012_C0.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH IN SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CARS", "sec": 3.21, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en012_N.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW ATE CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CARS", "sec": 3.579, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en012_R.wav", "text": "IN THIS DIAMIC TRANSPORT SHA EVERY ONE SHOW CONNECTED WITH AND SUBORDINATE TRANSPORT SYSTEM BASED ON MITE CAS", "sec": 3.309, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en013_B.wav", "text": "OUT OF FOURTEEN HUNDRED PEOPLE POLS PRIOR TO THE TWO THOUSAND TEN FEDERAL ELECTION THOSE WHO OPPOSED AUSTRALIA BECOMING A REPUBLIC GREW BY EIGHT PER CENT TITHOLTANE", "sec": 3.105, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en013_C0.wav", "text": "OUT OF FOURTEEN HUNDRED PEOPLE POLLED PRIOR TO THE TWO THOUSAND TEN FEDERAL ELECTION THOSE WHO OPPOSE AUSTRALIA BECOMING A REPUBLIC GREW BY EIGHT PER CENT SINCE TWO THOUSAND EIGHT", "sec": 2.742, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en013_N.wav", "text": "OUT OF FOURTEEN HUNDRED PEOPL POL PRIOR TO THE TWO THOUSAND TEN FEDERAL ELECTION THOSE WHO OPPOSE AUSTRALIA BECOMING A REPUBLIC A BY AGPE SEN IN  THOUSAND", "sec": 2.854, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en013_R.wav", "text": "I FORTBEFOREO FIRE TO THE TWO THOUSAND TEN FENERAL ELECTION THOUGH SPOWT U FELIA TE COMIN HER BOTEOT BY AESENBASE", "sec": 2.684, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en014_B.wav", "text": "THOUSANDS OF YEARS AGO A MAN CALD ARISTARCAS SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 3.03, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en014_C0.wav", "text": "THOUSANDS OF YEARS AGO A MAN CALLED ARISTARCUS SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 2.986, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en014_N.wav", "text": "THOUSAND  YEARS AGO A MAN POL WIS TARE SAID THAT THE SOLDIER  I MOVED AROUND SO", "sec": 3.051, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en014_R.wav", "text": "THOUSANDS OF YEARS AGO A MAN O POE RISTARCHAS SAID THAT TE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 3.109, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en015_B.wav", "text": "AN INCREASINGLY MORE POPULAR OPTION FOR THOSE PLANNING A GAP HERE IS TO TRAVEL AND LEARN", "sec": 2.557, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en015_C0.wav", "text": "AN INCREASINGLY MORE POPULAR OPTION FOR THOSE PLANNING A GAP YEAR IS TO TRAVEL AND LEARN", "sec": 2.549, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en015_N.wav", "text": "AN INCREASINGLY MORE POPULAR OPTION FOR THOSE PLANNING A GAP HERE IS TO TRAVEL ANOM", "sec": 2.559, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en015_R.wav", "text": "AN INCREASINGLY MORE POPULAR AMOUNT FOR MOS PLANNING A GAP INER IST TRAVEL AND LEARN", "sec": 2.555, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en016_B.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTA", "sec": 3.814, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en016_C0.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTA", "sec": 3.842, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en016_N.wav", "text": "THE MAIN LOPA DEER IS NUMBER ONE I IS NOT A COMPLEX BEER UT PLEASANT AND REFRESHING  THE OTHER LCA DEER IS FOR NAT", "sec": 3.745, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en016_R.wav", "text": "THE MAIN LOT BEAR IS NUMBER ONE IT IS NOT A COMPLEX YEAR BUT PLEASANT AND REFRESHING THE OTHER LITTLE BEAR IS CALLD MANTI", "sec": 3.572, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en017_B.wav", "text": "THE SPANIARDS STARTED THE COLONIZATION PERIOD WHICH LASTED FOR THREE CENTURIES", "sec": 2.23, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en017_C0.wav", "text": "THE SPANIARDS STARTED THE COLONIZATION PERIOD WHICH LASTED FOR THREE CENTURIES", "sec": 2.3, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en017_N.wav", "text": "THE SPANIARDS STARTED THE COLONIZATION PERIOD WHICH LASTED TIL THREE CENTURIES", "sec": 1.811, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en017_R.wav", "text": "THE SPANIARDS STARTED THE CONVERSATION T CH LASA FOR TREE CENTURIES", "sec": 2.226, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en018_B.wav", "text": "ACCORDING TO POLICE THE DRIVER OF THE VEHICLE THAT HIT THE PHOTOGRAPHER IS UNLIKELY TO FACE CRIMINAL CHARGE", "sec": 2.574, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en018_C0.wav", "text": "ACCORDING TO POLICE THE DRIVER OF THE VEHICLE THAT HIT THE PHOTOGRAPHER IS UNLIKELY TO FACE CRIMINAL CHARGES", "sec": 2.546, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en018_N.wav", "text": "ACCORDING TO POLICE THE DRIVER OF THE WE WAS AT ATOATAR AS UNLIKELY TO FAC O ATA", "sec": 2.423, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en018_R.wav", "text": "RESATLESTHE DRIMER IN TE BEN IF THE HEAD  PHATOGRAPHER IS UNLIKI FACE OEJOIN", "sec": 2.44, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en019_B.wav", "text": "TECHNOLOGY OFFERS THE SOLUTION WITH VIRTUAL FIELD TRIPS STUDENTS CAN LOOK AT MUSEUM ARTIFAC VISIT AN AQUARIUM OR ADMIRE BEAUTIFUL ART WHILE SITTING WITH THEIR CLASS", "sec": 4.81, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en019_C0.wav", "text": "TECHNOLOGY OFFERS THE SOLUTION WITH VIRTUAL FIELD TRIPS STUDENTS CAN LOOK AT MUSEUM ARTIFAC VISIT AN AQUARIUM OR ADMIRE BEAUTIFUL ART WHILE SITTING WITH THEIR CLASS", "sec": 6.051, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en019_N.wav", "text": "TECHNOLOGY OPERA ESORATION WITH VIRTUAL FIELD TRIPS STUDENTS CAN LOOK AT MUSIUM ARTIFAX VISIT AN AQUARIUM OR ADMIRE BEAUTIFUL ART WHILE SITTING WITH THEIR CLASS", "sec": 5.261, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en019_R.wav", "text": "TECHNOLOGY OFFERS THE SOLUTION O VIRTUAL FIADTRIS STUDENTS CAN LOOK AT MUSEUM ARRIFATS VISIT AN AQUARIUM OR ADMIRE BEEAUTIFUL ARK WHILE SITTING IN THEIR FLATS", "sec": 5.187, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en020_B.wav", "text": "WATER IS FILLING OVER THE LEVE IN A SECTION A HUNDRED FEET WIDE", "sec": 1.902, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en020_C0.wav", "text": "WATER IS SPILLING OVER THE LEVE IN A SECTION A HUNDRED FEET WIDE", "sec": 1.761, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en020_N.wav", "text": "WATER IS SPILLING OVER THE LEVI AN A SECTION A HUNDRED FEET WIDE", "sec": 1.814, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en020_R.wav", "text": "WATER IS SPILLING OVER THE LEVA AND A SECTION HUNDRED FEET WIDE", "sec": 1.838, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en021_B.wav", "text": "SOME FESTIVALS HAVE SPECIAL CAMPING AREAS FOR FAMILIES WOFH YOUNG CHILDREN", "sec": 1.972, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en021_C0.wav", "text": "SOME FESTIVALS HAVE SPECIAL CAMPING AREAS FOR FAMILIES WITH YOUNG CHILDREN", "sec": 1.909, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en021_N.wav", "text": "SOME FESTIVALS HAVE SPECIAL CANTIN AREAS FOR FAMILIES WITH YOUNG CHILDREN", "sec": 1.863, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en021_R.wav", "text": "SOME VESSELS HAD SPECIAL CARN VARIAS FOR BANDED WITH YOUNG CHILDREN", "sec": 1.864, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en022_B.wav", "text": "IT HAD BEEN SCHEDULED TO BE KEPT DOWN ON TO SAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 1.843, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en022_C0.wav", "text": "IT HAD BEEN SCHEDULED TO BE KEPT DOWN ON TUESDAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 1.731, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en022_N.wav", "text": "AHEAD OF ENO SCHEDULE TO DETEFTAN ON TOT STATES OVER STATES AFTER AN MENTAN SEACOURT HEARING", "sec": 1.738, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en022_R.wav", "text": "A HAV BEN SETTLED TO BE KEPT ONNT TESAOE STATE AFTER EMERGENCY GRAI", "sec": 1.773, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en023_B.wav", "text": "U S PARSON AND GEORGE W BUSH WELCOMED THE ANNOUNCEMENT", "sec": 1.865, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en023_C0.wav", "text": "U S PRESIDENT GEORGE W BUSH WELCOMED THE ANNOUNCEMENT", "sec": 1.912, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en023_N.wav", "text": "YOU BES CRI GO DUCKIN BOS IGANHUSBAND", "sec": 1.906, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en023_R.wav", "text": "YOU MUST PARDON GEORGE BIE BUSH WELCOME TEOE", "sec": 1.943, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en024_B.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW A SIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 3.288, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en024_C0.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 3.097, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en024_N.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES TO HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 3.714, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en024_R.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES A SASY PARS AT ALLOW STIRRUP LEATHER TOFAL A FAMILY OF OLL VAGRANTS BY A FALLING RIER", "sec": 3.636, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en025_B.wav", "text": "IF YOU VISIT THE ARCTIC OR ANTARCTIC AREAS IN THE WINTER YOU WILL EXPERIENCE THE POLAR NIGHT WHICH MEANS THAT THE SUN DOESN'T RISE ABOVE THE HORIZON", "sec": 3.264, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en025_C0.wav", "text": "IF YOU VISIT THE ARCTIC OR ANTARCTIC AREAS IN THE WINTER YOU WILL EXPERIENCE THE POLAR NIGHT WHICH MEANS THAT THE SUN DOESN'T RISE ABOVE THE HORIZON", "sec": 3.396, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en025_N.wav", "text": "IF YOU VISIT THE ARCTIC OR ANTARCTIC AREAS IN THE WINTER YOU WILL EXPERIENCE THE POLAR NIGHT WHICH MEANS THAT THE SUN DOESN'T RISE ABOVE THE HORIZON", "sec": 3.279, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en025_R.wav", "text": "IF YOU VISIT THE ARCTIC OR ANTARCTIC VARAYS IN THE WINTER YOU WILL EXPERENCE THE POLAR NIGHT WHICH REANS THAT THE SUN DOES N'T RISE ABOVE THE HORIZON", "sec": 3.541, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en026_B.wav", "text": "AND MANY CASES IM ROLLING ON A GAP ER COURSE ABROAD CAN ACTUALLY IMPROVE YOUR CHANCES OF MOVING AS A HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 2.975, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en026_C0.wav", "text": "AND MANY CASES ENROLLING ON A GAPOR COURSE ABROAD CAN ACTURALLY IMPROVE YOUR CHANCES OF MOVING INTO HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 2.288, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en026_N.wav", "text": "AND MANY CASES AR ROLING ON A CAPTERA CORSE ABROAD CONECTO A TOTER CHANCES OF MOVING ATO HIGHER EDUCATION BACK IN THER OWN COUNTRY", "sec": 2.833, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en026_R.wav", "text": "AN MANY CASES OF MOLII AFTER CORSE THE BROD CONNATIO AND QUICKER CHANCES THAT WOLS A HIGHER EDUCATION BACK IN HER OWN COUNTRY", "sec": 2.976, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en027_B.wav", "text": "CAME TO THE CONCLUSION DUE TO THE MULTITUDE OF POSITIVE COMMENTS AND ENCOURAGEMENTS SENT FOR BY BOTH FEMALE AND MALE INDIVIDUALS URGING THAT CONSTANSEPTION MEDICATION BE CONSIDERED A MEDICAL NECESSITY", "sec": 3.368, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en027_C0.wav", "text": "CAME TO THIS CONCLUSION DUE TO THE MULTITUDE OF POSITIVE COMMENTS AND ENCOURAGEMENTS SENT TO HER BY BOTH FEMALE AND MALE INDIVIDUALS URGING THAT CONTRACEPTION MEDICATION BE CONSIDERED A MEDICAL NECESSITY", "sec": 4.105, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en027_N.wav", "text": "CAME TO THIS CONCLUSION DUE TO THE MULTITUDE OF POSITIVE COMMENTS AND ENCOURAGEMENTS ENTOER BY BOTH FEMALE AND MALE INDIVIDUALS URGING THAT CONICEPTIV MEDICA TION BE CONSITERED  A MEDICAL NECESSITY", "sec": 4.265, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en027_R.wav", "text": "HANTO THI CONCLUSION DUE TO THE MULTITUDE OF FATER POMMENTS AT INSURGEMEN SENT SOHR BY BOTH FEMALE IND MALE INDIVIDUAL URGIN THA HALF OSETOL MEDICA TIOUNL BE CONSIDERED A MEDICAL NECESSITY", "sec": 4.363, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en028_B.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THES SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 3.126, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en028_C0.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THE SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 3.548, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en028_N.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS TE TALE OF A YOUNG DINOSAUR THE SAMPLE SHOWS ADULT FOPENC A NOT A CHICKS NOL", "sec": 3.335, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en028_R.wav", "text": "THE RESEARCHER SUGGESTED THAT EVEN THOUGH THIS IS THE FEEL OF THE IS THE SEA OAS ADULL PUAG AND NOT JUS DOW", "sec": 3.411, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en029_B.wav", "text": "IT WARNS NO ONE CAN GUARANTEE THAT ANY COURSE OF ACTION IN OUR RACK AT THIS POINT WILL STOP SECRETARIAN WARD FAR GROWING BALANCE OR SLIDE TOWARDS CHAOS", "sec": 2.945, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en029_C0.wav", "text": "IT WARNS NO ONE CAN GUARANTEE THAT ANY COURSE OF ACTION IN OUR RACK AT THIS POINT WILL STOP SECRETARIAN WARD FARE GROWING VIOLENCE OR SLIDE TOWARDS CHAOS", "sec": 3.044, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en029_N.wav", "text": "IT WARNS NO ONE CAN GUARANTEE THAT ANY COURSE OF ACTION IN OUR RACK AT THIS POINT WILL STOP SECRETARYN WAR FARS ROLLING ABOUT INTO SRIDE TOWARDS PAA", "sec": 2.868, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/en029_R.wav", "text": "IT WAS NO ONE TO GUARANTEE THAT ANY HORSE OF ACTION IN OR REKAN THIS PIN WIL STOP SAETUR WARFARE GOING BOD ORA SLIDE TOWARDS CHAOS", "sec": 2.991, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "inputs/ko000_B.wav", "text": "이 흥미로 마을을 선택하는 데 삼십 분을 투자일만 합니다", "sec": 5.563, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko000_C0.wav", "text": "이 승미로 마을을 산택하는 데 삼십 분을 투자할만 합니다", "sec": 2.868, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko000_N.wav", "text": "이 숨미로 마을을 선택하는데 삼십 분을 투자일만 합니자 다", "sec": 2.8, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko000_R.wav", "text": "이 미 마을 사직가은데 사식세을 찾아에야 한가", "sec": 2.89, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko001_B.wav", "text": "스해에 가장 주모 같은 손너먼트 열기는 십 이 월 마스 카닝더스의 홀로 경기장에서 열립니다", "sec": 4.389, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko001_C0.wav", "text": "드 해에 가장 주모 같은 토너먼트 경기는 십 이 월 마스 카니타스의 홀로 경기장에서 열립니다", "sec": 4.533, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko001_N.wav", "text": "주회에 가장 지무 같은 클억 먼츠 정기는 십 이월에 사 한 더스 솔로 경기장에서 열린이자다", "sec": 4.296, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko001_R.wav", "text": "일 대에해 발장이 쓴박 진 순만 원 겪이는 이월에 라 한스의 훌로 부문장에서 열입니다", "sec": 4.433, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko002_B.wav", "text": "사자 학원은 바다 살지 않으며 롯캠프턴 식접 방어기에 주로 서식한다", "sec": 2.058, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko002_C0.wav", "text": "바다 학원은 바다 살지 않으며 롯 캠프한 직접 강하기에 주로 서식한다", "sec": 2.145, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko002_N.wav", "text": "과자 하원 가자 살지 않으며 환수한 수족 사어지에 조서서한다", "sec": 2.0, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko002_R.wav", "text": "바하한무는 반람를 살게 하려며 무 생급한 조 당국에 뒤로 서서산하다", "sec": 2.11, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko003_B.wav", "text": "사위 문화의 구성원들은 종종 패션한 매너리즘 그리고 특정 후거를 포함하는 복특하고 상징적인 스타일를 통해 소속감을 나타낸다", "sec": 4.891, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko003_C0.wav", "text": "사위 문화의 구성원들은 종전 패한 매너리즘 그리고 특정 속그를 포함하는 독특하고 상징적인 스타일을 통해 소속감을 나타낸다", "sec": 5.998, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko003_N.wav", "text": "사위 문화의 구성원들은 줄동 세시한 렌너리자 그리고 특정 후거를 포함하는 복타고 상진전 인 스타일을 통향에 수습감을 나타내자 다", "sec": 5.749, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko003_R.wav", "text": "한인 인라인 산업의 종욕세 시장 매면여지 그이고 수장 수부를 포함하는 복지 하고 사진전이사 일 당해 수습감을하셨생가", "sec": 5.728, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko004_B.wav", "text": "이제 과학자세이터가 거자한 규모의 탄소 경제는 지난 이백 만년 동안 진주의 지나를 놓았던 안정적인 상태에서 생물권을 곤안했음을 보여 줍니다", "sec": 4.099, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko004_C0.wav", "text": "이세 과학자 데이터가 거대한 규모의 탄소 경제는 지난 이백 만 년 동안 인주의 지나를 더았던 안정적인 상태에서 생물권을 보안했음을 보여 줍니다", "sec": 3.988, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko004_N.wav", "text": "이제 과학자 페이터가 거제한 규모의 실소 경들는 지난 이만년 속은 실 지나해 놓았던 안성때 상태에서 생물천의 곤안할때도 보여 됩니다", "sec": 3.456, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko004_R.wav", "text": "이제 아그페이가 거사 사이 실 소년 때는 지난 유민년센 동안 이를 이사를 들어서 난전들을 상세에가 생각만을 몰란게생을 보든요", "sec": 3.666, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko005_B.wav", "text": "그계저에게 말이 안 되는 것 같았습니다 사실이 공편하지 않았어요", "sec": 2.71, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko005_C0.wav", "text": "그게 저에게 말이 안 되는 것 같았습니다 확실이 공편하지 않았어요", "sec": 2.642, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko005_N.wav", "text": "그계저에게 말이 안 되는 것 같셨습니다 사실이 궁편하지 않았어다", "sec": 3.116, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko005_R.wav", "text": "급이즈 일리 말은 아 하았으니나 화씨 분편지 않았어요", "sec": 3.309, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko006_B.wav", "text": "대부분 학생들이 가장 비판적인 청조님으로 블로을 작자는 비판의 피하기 위해 그책기를 향상시키려고 노력하기 시작한다", "sec": 4.734, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko006_C0.wav", "text": "대부분 학생들이 가장 비판적인 청중임므로 블로을 작가는 비판을 피하기 위해 그식기를 향상시키려고 노력하기 시작합니다", "sec": 3.812, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko006_N.wav", "text": "대부분 학생들이 가장 비판적인 청수님으로 블로을작가는 비판의 피하기 위해 그시들이 현장십킬이가기시시다", "sec": 4.029, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko006_R.wav", "text": "대부 세즈이 가장 기 판소 수중로 불론문사들의 민난 얼니에 그시의 현사실실고분하는 시산다", "sec": 3.523, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko007_B.wav", "text": "파리는 아마도 아프리카에서 가장 번진 광광 연소이며 나는 방문 씩 사일라이트가 될 것이다", "sec": 4.337, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko007_C0.wav", "text": "사파리는 아마도 아프리카에서 가장 멋진 관광 연소이며 많은 방문에의 사일라이트가 될 것이다", "sec": 4.537, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko007_N.wav", "text": "파기는 아마도 아프리카에서 가장번침 장권 연소인 점 나는 광융 시의 사일라이트가될 것이다", "sec": 4.411, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko007_R.wav", "text": "장타에는 아무 프리카에서 가장더 지 공박 건소인 열 안훈 금 사이다게 찾아게 가졌요", "sec": 4.498, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko008_B.wav", "text": "특배에서는 물건을 빨리 배달해 주는 대가로 많은 보수를 마십니다 종전 업무서료 긴급 수리를 위한 상품이나 예비 부 품의 경우에는 시간이 매우 중요합니다", "sec": 4.316, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko008_C0.wav", "text": "택배에사는 물건을 빨리 배달해 주는 대가로 많은 보수를 받습니다 종종 업무서료 긴급 수리를 위한 상품이나 예비 부품의 경우에는 시간이 매우 중요합니다", "sec": 4.367, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko008_N.wav", "text": "스트에사는 물건을 빨리 배달해주는 때가로 많은 고스를 마습니자 원조 법조설료 기의줄조의를 리한 천순이나 예리국 분리경우에는 시간이 매우 중요다", "sec": 4.351, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko008_R.wav", "text": "특배에서는 의원 빨빼아있는 데가로 많은 버스가스가 중종 업부서요 기주를 리하쓴 분이나 예의 에리 우인는 시장매우 주었다", "sec": 4.295, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko009_B.wav", "text": "대료수로는 휴의를 보내 기용으로 좋은 주제가 될 수 있습니다", "sec": 2.553, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko009_C0.wav", "text": "대료수로는 휴의를 보내 기용으로 좋은 주제가 될 수 있습니다", "sec": 2.652, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko009_N.wav", "text": "대륙수로는 휴일를 국내 기험으로 존 규제가 될수 있습다", "sec": 2.473, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko009_R.wav", "text": "뇌우스는 휴의 인행기으로 조은 주 할습", "sec": 3.03, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko010_B.wav", "text": "수고이 재품들은 대량 생산된 유사제품들만큼 나지 않을지라도 불도품으로 정해할 수 있을 것입니다", "sec": 5.167, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko010_C0.wav", "text": "수고이 재품들은 대량 생산된 유사제품들만큼 나지 않을지라도 골동품으로 정해할 수 있을 것입니다", "sec": 4.798, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko010_N.wav", "text": "수국에 자품들은 대량 생산된 조사제들 마는 말지 않을지라도 불속품으로 정할 수 있을 것입니다", "sec": 5.025, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko010_R.wav", "text": "수국이 시들의 배열 생산된인 유장재품늘과 습날 양시 아는지자로 골동로서 알 수 있을습니요", "sec": 4.851, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko011_B.wav", "text": "최종 전소는 이십 일 세 이십  로 일 쩜차 승부였으며 올 브렉스의 십 오 년생으로 끝났다", "sec": 2.872, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko011_C0.wav", "text": "최성 전소는 이십 일 대 이십  로 일 쩜 차 승부였으며 올브레스의 십 오 년승으로 끝났다", "sec": 2.534, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko011_N.wav", "text": "최천전사는 이십 일 세 이 으로 일 퍼 대승 보였으며 돌 레트의 십 오 년세 으하 가았다", "sec": 2.564, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko011_R.wav", "text": "알노총소는 이십 일 리 이십 의원이 다소선으며 올 레세의 십 고 여행으로 보나다", "sec": 2.475, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko012_B.wav", "text": "사회는 물의 양에 따라 대직하거나 물게 될 수 있다", "sec": 3.772, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko012_C0.wav", "text": "카지는 물의 양에 따라 퇴직하거나 물게 될 수 있다", "sec": 2.892, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko012_N.wav", "text": "차회는 물의 양에 따라 게직하거나 금게 될 수 있 다", "sec": 3.006, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko012_R.wav", "text": "사회는 리일 양에 따라 게시 춰서나 금지 해 수이가", "sec": 2.845, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko013_B.wav", "text": "어음 속에서 피라들을 볼 수 있고 추가 시작하기 전에 보려속에서 피라미들을 볼 수 있습니다", "sec": 3.619, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko013_C0.wav", "text": "어음 속에서 피라미들을 볼 수 있고 추가 시작하기 전에 고역속에서 피라이들을 볼 수 있습니다", "sec": 3.616, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko013_N.wav", "text": "어음 속에서 피라미들을 볼 수 있고 추가 시작하기 전에 보료속에서 피라미지을 볼 수 있습니다", "sec": 3.648, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko013_R.wav", "text": "어느 손에서 시를 물수이고 추가 세 산의 보유속에서 수명들를 볼 수 있습니다", "sec": 3.512, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko014_B.wav", "text": "비수했을 시가 법 행관들이 따타나지 않자 간반에 광범이한 약할이 계속되었다고 전해진다", "sec": 3.73, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko014_C0.wav", "text": "비스객트 시가 법 집은관들이 따타나지 않자 간반에 광범이한 약찰이 계속되었다고 전했 습니다", "sec": 3.726, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko014_N.wav", "text": "디집트 트 시가  은관객이 따지 나지 않자 간반에 광범이한 약할리 기되었다고 전했으다", "sec": 3.999, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko014_R.wav", "text": "이드 시장지인 법팅는 레이라차생한사 가화도 강으로 향락나아는 게속되다고 전해진다", "sec": 3.848, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko015_B.wav", "text": "조직이 혁신적이 데려면 리더집은 혁신 문학뿐만 아니라 공유 지신및 조직적인 학습을 창조해야 합니다", "sec": 4.082, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko015_C0.wav", "text": "조직이 혁신적이 되려면 리더집은 혁신 문학뿐만 아니라 공유 지신 및 조직적인 학습을 창조해야 합니다", "sec": 4.104, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko015_N.wav", "text": "조직이 혁신적이 전려면 이더집은 확신 문학뿐만 아니라 골 지신지 조직적인 습을 창조해야 합니 다", "sec": 4.164, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko015_R.wav", "text": "조 혁신적이 제가해 이라는 확신구나 그만하니라 고유시신이 조직전인 스을 신부해야 하합다", "sec": 4.594, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko016_B.wav", "text": "대부분의 경우 해외 계이어 코스에 등록하면 실제로 고급에서 고등 교육의 진학할 가능성을 높 수 있습니다", "sec": 3.731, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko016_C0.wav", "text": "대부분의 경우 해외 게이어 쿠스에 등록하면 실제로 고국에서 고등교육에 진학할 가능성을 높일 수 있습니다", "sec": 3.811, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko016_N.wav", "text": "대부분의 경우 세외 계어 코씬에 등록하면 실제로 고속에서 고증에게 진각할 가능성을  그일 수 있다", "sec": 4.246, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko016_R.wav", "text": "대부분의 여우 해외 기 호스에 진속하면 실제로 고기 있어 모는 유 메시을 발수 미시시다", "sec": 3.494, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko017_B.wav", "text": "일부 축제들은 어린아이들이 있는 가족들을 위한 특별한 캠풍공간을 가지고 있습니다", "sec": 2.18, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko017_C0.wav", "text": "일부 축제들은 어린아이들이 있는 가족들을 위한 특별한 캠핑공간을 가지고 있습니다", "sec": 2.124, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko017_N.wav", "text": "일부 축제들은 어린 아이들이 있는 가족들을 위한 습별한 캠피공사에 다시고습니해다", "sec": 2.488, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko017_R.wav", "text": "뉴루 축제는 버위아이에 있는 가습들을 위한 특배한 시용만을 달것입다", "sec": 2.449, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko018_B.wav", "text": "종 진략 장비를 갖춘 경체들이 마다무 진입해 최루가스기하여 수감자들의 코으로 몰여 습니다", "sec": 3.499, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko018_C0.wav", "text": "고폭풍 진압 장비를 갖춘 경찰들이 마닥으로 진입해 최루가스를 이용하여 수감자들을 코으로 몰어나습니다", "sec": 2.967, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko018_N.wav", "text": "종 진략 장비를 갖춘 경체들이 자아물 지해 최루가스기하여 수방자들의 선으로 묘사놓습니다", "sec": 2.872, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko018_R.wav", "text": "은 지원전 일 낮주 증체들이 마은 명치체 휴운가스에 우면 수박자들를 힘물 돌아놓갔습니다", "sec": 2.803, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko019_B.wav", "text": "이 역동적인 수송자들은 어떤 시그로든 모든 사람들이 자가용을 기관으로 하는 수송 실팀과 연결되고 기를 기원하도록 한다", "sec": 3.689, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko019_C0.wav", "text": "이 역동적인 수송처들은 어떤 식으로든 모든 사람들이 자가용을 기반으로 하는 수송 시 스템과 연결되고 이를 지원하도록 한다", "sec": 3.83, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko019_N.wav", "text": "이 역동적인 수송년실은 어떤 시그로든 모든 사람들을 자가용물 계단으로 하는 수천 신스템과 연결적고 목질를 지원하기 그다", "sec": 3.761, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko019_R.wav", "text": "이 영용동생인 수송실들은 어떤 시는 모든 사이 자가을 입반능하는 수정실생과 연결되고  심화 일감다", "sec": 3.6, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko020_B.wav", "text": "필리핀 정북에 사용된 미국 제국 주의 전쟁 비용은 필리페인 자신들에 의해 지급되였다", "sec": 3.658, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko020_C0.wav", "text": "필리핀 정북에 사용된 미국 제국 주의의 전쟁 비용은 필리핀인 자신들에 의해 지급되다", "sec": 3.676, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko020_N.wav", "text": "필리핀 정국에 사용된 미국  질의 전쟁 수요는 플리인 자신들에 의해 지급되였다", "sec": 3.616, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko020_R.wav", "text": "피리시 선전국에 사용된 미국세 지지 용을 펠리 자신들에 의해 지속 되이다", "sec": 3.665, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko021_B.wav", "text": "주요 지역 맥주는 넘버원으로 복합적인 풍민은 아니지만 기분료 상금한 매주입니 또 다른 지역 맥출르는 많다가 있습니다", "sec": 4.322, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko021_C0.wav", "text": "주요 지역 맥주는 넘버원으로 복합적인 풍민은 아니지만 기분좋 상금한 맥주입니다 또 다른 지역 맥주로는 많다가 있습니다", "sec": 4.529, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko021_N.wav", "text": "주요 지역 맥주는 연보원으로 벽화적인 풍민은 아니지만 기금조 사품만 매출니다 다른 지역 맥출는 만다가 씀다", "sec": 4.433, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko021_R.wav", "text": "주요지역 백슈인 넘어하으로 북한적이 흥민을 당시만 기금중 황유주나 또 다른 시아 민출 많다라았습다", "sec": 4.371, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko022_B.wav", "text": "경찰에 따르면 사진기자를 진 차장의 운전자는 성사 고발을 당할 가능성이 났다", "sec": 4.387, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko022_C0.wav", "text": "경찰에 따르면 사진 기자를 진 차장의 운전자는 형사 고발을 당할 가능성이 났다", "sec": 3.557, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko022_N.wav", "text": "경찰에 따르면 사진투자를 진차량의 운전자는 형사 고발를 당할 자성이 났다", "sec": 3.352, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko022_R.wav", "text": "전 세계자니는 사진투자 일신 차생에 인전자는 성사 고발을 좋할 수 성이 나가", "sec": 3.233, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko023_B.wav", "text": "서유르는 대륙그로부터의 먼 거리로 인해 간라하구스에 일차 방목 동물인 거대 거부 기처럼 여행할 수 없었습니다", "sec": 3.244, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko023_C0.wav", "text": "포유르는 대륙그로부터의 먼 거리로 인해 관라하고 씨 일차 방목 동물인 거대 거부 기처럼 여행할 수 없었습니다", "sec": 3.217, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko023_N.wav", "text": "푸유리는 대륙프로부터의 먼 거리로 인해 전라타모씨에 일차 방역 들들이 사대 은 재겨에 살십었다", "sec": 3.171, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko023_R.wav", "text": "푸유 디부르부터의 영분일 인해 알아바오스에 의사되는 도들이 거대  에 전 낼 수 습다", "sec": 3.427, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko024_B.wav", "text": "현지 당국은 그 발전소 인근 주민들에게 실뢰 머며 에어컨을 쓰고 수동물을 마시지 말라고 경고하고 있다", "sec": 4.409, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko024_C0.wav", "text": "현지 당국은 그 발전소 인근 주민들에게 실뢰 머물며 에어컨을 쓰고 수동물을 맛시지 말라고 경고하고 있다", "sec": 4.459, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko024_N.wav", "text": "현지 장국은 그 발전소 인근 주민들에게 사실내 머면 에어촌을 쓰고 실은물을 맛시지 말라고 정부하고 있다", "sec": 4.451, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko024_R.wav", "text": "산지 도국은 쓴 안전수 있는 지들에대 신뢰에 머며 애어 생산 들고 숨물을 맛씀말라고 권고하고 있다", "sec": 4.673, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko025_B.wav", "text": "수천년전 아이스다고라는 사람이 태양계가 태양을 중심으로 움직겠다고 주장했다", "sec": 3.316, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko025_C0.wav", "text": "수천년 전 아이스다고라는 사람이 태양계가 태양을 중심으로 움직낀다고 주장했다", "sec": 3.653, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko025_N.wav", "text": "수천여전의 아이다구라는 사람은 태양새가 태양의 중심으로 미직겠자고 주장했다", "sec": 3.319, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko025_R.wav", "text": "수슨전전에 아이다고많은 세이 태역리나 새양를 주시지 나은 주장이다", "sec": 3.475, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko026_B.wav", "text": "미 시점에서 이라크의 행석이 군파적인 전쟁이나 폭력이 증가하는 것 보은 혼돌자 상태를 막을 수 있다는 데 보장은 없다", "sec": 3.106, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko026_C0.wav", "text": "지 시점에서 이라크 행동이 정파적인 전쟁이나 폭력이 증가하는 것 포은 혼돌을 상태를 막을 수 있다는 데 보장은 없다", "sec": 3.157, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko026_N.wav", "text": "미기쯤에서 미학수의 선습이 용파적에되이 막 새력이 증짜하면 천엔 선셜의 상택를 나수 수 있다는 채 부장은 높다", "sec": 1.965, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko026_R.wav", "text": "이시절땐 유덟빼일문이에 종파하인 문쟁이며 호육에 응 가하서 보건 송문에 하사는 맞어진다는 데 고자도다", "sec": 1.987, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko027_B.wav", "text": "피록 우이물품의 팔십 퍼센트가 중앙아메리카 국가들에서 관제를 통해 세금이 포가된 우리가 장순을 대작한다", "sec": 3.225, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko027_C0.wav", "text": "비록 우리물품의 팔십 퍼센트가 중앙 아메리카 국가들에서 관습를 통해 세금이 부가된 우리가 장신을 대작한다", "sec": 3.262, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko027_N.wav", "text": "비록 이 물품이 팔십 퍼센트가 중앙 하메리카 습사들에서 관실를 통해 최그이 구가되자 우리가 장순이 대작보 다", "sec": 3.328, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko027_R.wav", "text": "비고 은니의 팔십 퍼센트가 중앙함 이카 습자들에서 안세 등에 새누 기수가진가우리가 잔 실 를 세 전가", "sec": 3.182, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko028_B.wav", "text": "동아프리카에 사들은 아프리카 동부 여산을 따라 인도양에 자리 잡고 있다", "sec": 2.251, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko028_C0.wav", "text": "동아프리카에 섬들은 아프리카 동부 전원을 따라 인도양의 자리 잡고 있다", "sec": 2.301, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko028_N.wav", "text": "공아수리카일 섬들은 아프리카 공부 하을 따라 인구양에 자리잡 고 있다", "sec": 2.294, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko028_R.wav", "text": "도아도 육사이신들은 아프리 사 농부이 않내는가라 인부량게 달리할 뽑인다", "sec": 2.259, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko029_B.wav", "text": "수상자들이 병원으로 이송되고 싸움이 중경단되자 약 사십 명이 초관자들은 교도소 마정에서 버지며 각짜 유치장으로 돌아가기 거부습니다", "sec": 2.388, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko029_C0.wav", "text": "부상자들이 병원으로 이송되고 싸움이 중단되자 약 사십 명의 추감자들은 교도소 마닥에서 버티며 각자 유치장으로 돌아가게 거부했습니다", "sec": 2.485, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko029_N.wav", "text": "수상자들이 병원으로 이송되고 사움이 중단되자 약 사십 명이 추상자들은 교 소부 과정에서 지며 제 유치 정속  나이 거부으되 다", "sec": 2.418, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "inputs/ko029_R.wav", "text": "수상세 용원을 리즈로 이 있는데자 약 사십 명이 수상자들은 교육 마다에서 보면 자지 유치 곱 그람이 법이습니다", "sec": 2.79, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/en000_B.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUS ON CLASSICAL TEXTS AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.256, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en000_C0.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUSED ON CLASSICAL TEXT AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.286, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en000_N.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUS ON CLASSICAL TEXT AND IN PARSICULAR ON THE BIBLE AND LATIN", "sec": 1.317, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en000_R.wav", "text": "NATURALISTAND PHILOSOPHERS OCES ON LASSICAL TEX AND IN PARTICULAR ON THE VIA LATN", "sec": 1.22, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en001_B.wav", "text": "THE FOREST AREN'T JUST MANGROV WILD THOUGH THEY INCLUDE SOME OF THE LAST REMAINING SANDS OF THE MIGHTY JUNGLES WHICH ONCE COVERED THE GANETIC PLAIN", "sec": 1.828, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en001_C0.wav", "text": "THE FORESTS AREN'T JUST MANGROV SWAMPS THOUGH THEY INCLUDE SOME OF THE LAST REMAINING STANDS OF THE MIGHTY JUNGLES WHICH ONCE COVERED THE GANNETIC PLAIN", "sec": 1.902, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en001_N.wav", "text": "THE FOREST AREN'T JUST MAN GROWS WILD THE O BANDS WHO SOME OF THE LAST REMANY TANS OF ALMIGHTY JUNGLES WHIC ONCE COVERED  MAGANMGNETIC PLAIN", "sec": 1.838, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en001_R.wav", "text": "BUT THE FOREST ARNT US NAO SWAMP THOU BEINE SO TE LASTRAS OF THE MIGHTY DEVILS O HANO GAN YE QUEEN", "sec": 1.908, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en002_B.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATALAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 1.397, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en002_C0.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATALAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 1.314, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en002_N.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATALAN BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LOE", "sec": 1.332, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en002_R.wav", "text": "HOWEVER MOST SIDES ARE INDICATED ONLY IN CONOLAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL IIGE", "sec": 1.362, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en003_B.wav", "text": "I LOST MY SISTER AND HER FRIEND AND ON MY WAY THERE WERE TWO DISABLED PEOPLE IN REAL CHEERS PEOPLE JUST JUMPING OVER AND PUSHING THEM ARMAND VARSACI SAID", "sec": 1.993, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en003_C0.wav", "text": "I LOST MY SISTER AND HER FRIEND AND ON MY WAY THERE WERE TWO DISABLED PEOPLE IN WHEEL CHAIRS PEOPLE JUST JUMPING OVER AND PUSHING THEM ARMAND VERSACI SAID", "sec": 1.886, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en003_N.wav", "text": "I LOST MY SISTER AND HER FRIEND AND ON MY WAY THERE WERE TWO DISABLED PEOPLE IN TELL TEARS PEOPLE JUST JUMPING OVER AND PUSHING  ARMAND VOR SACA SE", "sec": 1.908, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en003_R.wav", "text": "I BOGT MY SISTER AND HER FRIEND AND ON MY WAY HERE WERE TOO TESA PLE IN REAL CHAIRS PEOPLE JUST JUMPING OVER AND PUSHING THEM OR MA PARSAKI SAID", "sec": 1.82, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en004_B.wav", "text": "PREVIOUSLY RING THE O JM SIMANO REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL WASN'T AUDIBLE FROM HIS SHOP IN HIS GARAGE", "sec": 2.474, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en004_C0.wav", "text": "PREVIOUSLY RING C E O JM SIMONO REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL WASN'T AUDIBLE FROM HIS SHOP AN HIS GARAGE", "sec": 2.499, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en004_N.wav", "text": "PREVIOUSLY RIN C E O ON JAME SIMON REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL WAS N AUDIBLE SEMO SHOUTS A IS GARA", "sec": 2.739, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en004_R.wav", "text": "PREVIOUSLY RA O J SUNO REMARKED THE COMPANY SERAT WHENHE SWIRROWS AUDB FROM HIS SHOP IN HIS GARAGE", "sec": 2.564, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en005_B.wav", "text": "WOMEN SHOULD REALIZE THAT CULTURAL DIFFERENCES MAY RESULT IN WHAT THEY WOULD CONSIDER HARASSMENT AND IT IS NOT UNCOMMON TO BE FOLLOWED GRABBED BY THE ARM ET CETERA", "sec": 1.816, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en005_C0.wav", "text": "WOMEN SHOULD REALIZE THAT CULTURAL DIFFERENCES MAY RESULT IN WHAT THEY WOULD CONSIDER HARASSMENT AND IT IS NOT UNCOMMON TO BE FOLLOWED GRABBED BY THE ARM ET CETERA", "sec": 1.763, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en005_N.wav", "text": "WOMEN SHOULD REALIZE THAT COTAL DIFFERENCES MAY WRESULT IN WHAT THEY WA CONSIDERD ARASSMENT AND IT IS NOT UNCOMMON TO BE FOLLOWED GRABBED BY THE ARM ET CETERA", "sec": 1.774, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en005_R.wav", "text": "WOMEN SHOULD REALIZE THAT NOTAL DIFFERENCE IS MAY RESULT IN WHAT THEY W CONSIDER HERASS ME IS NOT ACOMO TO BE FOLLOWED GRABYTY O ET CETERA", "sec": 1.723, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en006_B.wav", "text": "HIS ONE THOUSANDTH SAMPLES A MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID CONKER ESTRA AND TWO THOUSAND WHICH IS LISTED IN THE GINNET BOOK OF WORLD RECORD", "sec": 2.029, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en006_C0.wav", "text": "HIS ONE THOUSANDTH STAMP WAS THE MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID CONKER ESTRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINNIS BOOK OF WORLD RECORDS", "sec": 2.138, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en006_N.wav", "text": "HIS ONE THOUSAND STAMP WAS A MAGNIFICENT GREAT BT BY SWEDISH KINGS BY DAVID PONKER ESTRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINNIS BOOK OF WORD RECORDS", "sec": 2.015, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en006_R.wav", "text": "HIS ONE THOUSAND EXAMPLES THEF MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID POCKER ASTA AND TWO THOUSAND WHICH IS LISCITED E IN IS BOOK OF WOLD RECORENS", "sec": 2.119, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en007_B.wav", "text": "SUCH THINGS HAVE BECOME SEPARATE DISCIPLINES WHICH FOCUS ON PROVIDING SOLUTIONS TO REAL LIFE PROBLEMS", "sec": 1.572, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en007_C0.wav", "text": "SUCH THINGS HAVE BECOME SEPARATE DISCIPLINES WHICH FOCUS ON PROVIDING SOLUTIONS TO REAL LIFE PROBLEMS", "sec": 1.535, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en007_N.wav", "text": "SUCH THINGS HAVE BECOME A SEPARATE DIFFICULI WHICH FOK UPON PROVIDID SOLUTIONS CAN RULE OUT CAB", "sec": 1.53, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en007_R.wav", "text": "SUCH THINGS HAD BECOMO SEVERA DISCIPLINES WHICH LOOK USON TELIE ALLUSIONS TO TELI LAWS", "sec": 1.54, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en008_B.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET OUSH JMES THAL NINETEEN NINETY FIVE", "sec": 1.708, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en008_C0.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE JAMES TAL NINETEEN NINETY FIVE", "sec": 1.706, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en008_N.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERMITTENT JANE TTHAT NINETEEN NINETY FIVE", "sec": 1.627, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en008_R.wav", "text": "FOR EXAMPLE LEARNING AND SOCIAL DICTION ARE SUGGESTED AS IMPORTANT AND MORATES FOR ANYMAS JAMES A TALL NINETEEN NINETY FIVE", "sec": 1.648, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en009_B.wav", "text": "EVENTUALLY WOODEN WHEELS WERE REPLACED BY IRON WHEELS IN SEVENTEEN SIXTY SEVEN THE FIRST FULL IRON RAILS WERE INTRODUCED", "sec": 2.426, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en009_C0.wav", "text": "EVENTUALLY WOODEN WHEELS WERE REPLACED BY IRON WHEELS IN SEVENTEEN SIXTY SEVEN THE FIRST FULL IRON RAILS WERE INTRODUCED", "sec": 2.308, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en009_N.wav", "text": "EVENTUALLY WOODEN WHEELS WERE REPLACED BY IRON WHEELS IN SEVENTEEN SIXTY SEVEN THE FIRST FULL IRON RAILS WERE INTRODUCED THERE WERE O ARG", "sec": 2.386, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en009_R.wav", "text": "EVENTUALLY WOODEN WHEELS WERE REPLACED BY FIRE WHEELS IN SEVENTEEN SIXTY SEVEN THE FIRST FOLL IRON RAILS WERE INTRODUCED", "sec": 2.314, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en010_B.wav", "text": "BUSH SPOKESMAN GORDON GONDRO CALLED NORTH COREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 2.336, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en010_C0.wav", "text": "BUSH SPOKESMAN GORDON GONDRO CALLED NORTH COREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 2.258, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en010_N.wav", "text": "BUSH SPOKESMEN GORDON JONDRO CALLED NORTH PARIAS PLAGS A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE PORIAN PENINSULA", "sec": 2.318, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en010_R.wav", "text": "BUSH BOLSMAN GORDEN JOHN ROW CALLED MORTURIS PLEDGE AND MAO SETFORS THE GOLD OF ACHIEVING THE VERIFIABLE D NUCLEAZATION OF THE KOREAN PENINSULA", "sec": 2.306, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en011_B.wav", "text": "HER FIRST WAS THE SHALOM WHERE SHE EARNED A DID NOT FINISH IN HER FIRST RUN THIRTY SIX OF THE ONE HUNDRED SIXTEEN COMPETITORS HAD THE SAME RESULT IN THAT RACE", "sec": 2.485, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en011_C0.wav", "text": "HER FIRST WAS THE CHALOM WHERE SHE EARNED A DID NOT FINISH IN HER FIRST RUN THIRTY SIX OF THE ONE HUNDRED SIXTEEN COMPETITORS HAD THE SAME RESULT IN THAT RACE", "sec": 2.361, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en011_N.wav", "text": "HER FIRST AS O CHALON WHERE SHE BERIN DID NOT FINISH IN HER FIRST RUN THIRTY SIX OF THE ONE HUNDRED SIXTEEN COMPETITORS HAD THE SAME RESULT IN THAT RACE", "sec": 2.443, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en011_R.wav", "text": "HER FIRST WAS THE SHOW WHERE SHE EARNED AND DID NOT FINISH IN HER FIRST ROM THIRTY SIX OF THE ONE HUNDRED SIXTEEN COMPETITORS HAVE THE SAME RESULT IN THAT RACE", "sec": 2.38, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en012_B.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CARS", "sec": 1.848, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en012_C0.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH IN SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CARS", "sec": 1.711, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en012_N.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOWAE CONNECTED WITH AND SUPPORTING A TRANSPORTS OFSOME BASED ON PRIVATE CAR", "sec": 1.75, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en012_R.wav", "text": "IN THIS DINAMIC TRANSPORT SHA EVERY ONE SHOW CONNECTED WITH AN OBORDATANFORES E BASED ON MITE CAUSE", "sec": 1.793, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en013_B.wav", "text": "OUT OF FOURTEEN HUNDRED PEOPLE POLD PRIOR TO THE TWO THOUSAND TEN FEDERAL ELECTION THOSE WHO OPPOSED AUSTRALIA BECOMING A REPUBLIC GREW BY EIGHT PER CENT TO THOUSAND EIGHT", "sec": 1.89, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en013_C0.wav", "text": "OUT OF FOURTEEN HUNDRED PEOPLE POLLED PRIOR TO THE TWO THOUSAND TEN FEDERAL ELECTION THOSE WHO OPPOSE AUSTRALIA BECOMING A REPUBLIC GREW BY EIGHT PER CENT SINCE TWO THOUSAND EIGHT", "sec": 1.836, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en013_N.wav", "text": "OUT OF FOURTEEN HUNDRED PEOPL BOD PRIOR TO THE TWO THOUSAND TEN FEDERAL ELECTION THOSE WHO OPPOSE AUSTRALIA BECOMING A REPUBLIC BY APERSON SO SI THOUSAND", "sec": 1.73, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en013_R.wav", "text": "IAV FORTU EBEFOR FOL FIRE TO THE TWO THOUSAND TEN FEDERAL ELECTION THOSE WHO APOSE UTELA BECOME HERPALI OT BY AGRE SENTAS", "sec": 1.767, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en014_B.wav", "text": "THOUSANDS OF YEARS AGO A MAN CALLED ARISTARCAS SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 1.977, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en014_C0.wav", "text": "THOUSANDS OF YEARS AGO A MAN CALLED ARISTARCUS SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 1.894, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en014_N.wav", "text": "THOUSAND TENTY YEARS AGO A MAN PAL IRISTAR SA SAID THAT  SOL MOVED AROUND TE SIN", "sec": 1.888, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en014_R.wav", "text": "OSOOF YEARS AGO A MANOF COE RISTARCHOS SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 1.965, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en015_B.wav", "text": "AN INCREASINGLY MORE POPULAR OPTION FOR THOSE PLANNING A GAP YEAR IS TO TRAVEL AND LEARN", "sec": 1.674, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en015_C0.wav", "text": "AN INCREASINGLY MORE POPULAR OPTION FOR THOSE PLANNING A GAP YEAR IS TO TRAVEL AND LEARN", "sec": 1.683, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en015_N.wav", "text": "AN INCREASINGLY MORE POPULAR OPTION FOR THOSE PLINNING A GAP HERE IS TO TRAVEL ANNOMA", "sec": 1.657, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en015_R.wav", "text": "AN INCREASENLY MORE POPULAR OFTIN FORE MOST PLANNING A GAP NEAR HIS TRAVEL AND LERN", "sec": 1.592, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en016_B.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTA", "sec": 2.04, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en016_C0.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTA", "sec": 1.913, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en016_N.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER SPOR NAT", "sec": 1.994, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en016_R.wav", "text": "THE MAIN LITTE BEAR IS LUER ONE IT IS NOT A COMPLEX DEAR BUT PLEASANT AND REFRESHING THE OTHER LITTLE BEAR IS CALLED MANTI", "sec": 1.966, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en017_B.wav", "text": "THE SPANIARDS STARTED THE COLONIZATION PERIOD WHICH LASTED FOR THREE CENTURIES", "sec": 1.034, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en017_C0.wav", "text": "THE SPANIARDS STARTED THE COLONIZATION PERIOD WHICH LASTED FOR THREE CENTURIES", "sec": 1.029, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en017_N.wav", "text": "THE SPANIARDS STARTED THE COLONIZATION PERIOD WHICH LASTED FOR THREE CENTURIES", "sec": 1.099, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en017_R.wav", "text": "THE SPANIARDS STARTED THE CONVERSATION PERIOD WHICH LASTED FOR THREE CENTURIES", "sec": 1.087, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en018_B.wav", "text": "ACCORDING TO POLICE THE DRIVER OF THE VEHICLE THAT HID THE PHOTOGRAPHER IS UNLIKELY TO FACE CRIMINAL CHARGE", "sec": 1.437, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en018_C0.wav", "text": "ACCORDING TO POLICE THE DRIVER OF THE VEHICLE THAT HIT THE PHOTOGRAPHER IS UNLIKELY TO FACE CRIMINAL CHARGES", "sec": 1.463, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en018_N.wav", "text": "ACCORDING TO POLICE THE DRIVER OF THE VEI WAS A HAD OF TETA AS UNLIKELY TO FATO TRA", "sec": 1.525, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en018_R.wav", "text": "REDA LIS THE DRIVER AN THE BEN IF THE HEAD O TATOGRAPHER I IS UNLIG FACE O CI", "sec": 1.461, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en019_B.wav", "text": "TECHNOLOGY OFFERS THE SOLUTION WITH VIRTUAL FIELD TRIPS STUDENTS CAN LOOK AT MUSEUM ARTIFAC VISIT AN AQUARIUM OR ADMIRE BEAUTIFUL ART WHILE SITTING WITH THEIR CLASS", "sec": 2.907, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en019_C0.wav", "text": "TECHNOLOGY OFFERS THE SOLUTION WITH VIRTUAL FIELD TRIPS STUDENTS CAN LOOK AT MUSEUM ARTIFAC VISIT AN AQUARIUM OR ADMIRE BEAUTIFUL ART WHILE SITTING WITH THEIR CLASS", "sec": 2.767, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en019_N.wav", "text": "TECHNOLOGY OFFERS THE SORITION WITH VIRTUAL FIELD TRIPS STUDENTS CAN LOOK AT MOSIUM ARTIFAX VISIT AN AQUARIUM OR ADMIRE BEAUTIFUL ART WHILE SITTING WITH THEIR CLASS", "sec": 3.046, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en019_R.wav", "text": "TECHNOLOGY OFFERS THE SOLUTION OF VIRTUAL FIEL TRIPS STUDENTS CAN LOOK AT MUSEUM ARIFATS VISIT AN AQUARIUM OR ADMIRE BEAUTIFUL ART WHILE SITTING IN THEIR CLASS", "sec": 2.863, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en020_B.wav", "text": "WATER IS FILLING OVER THE LEVE IN A SECTION A HUNDRED FEET WIDE", "sec": 1.057, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en020_C0.wav", "text": "WATER IS SPILLING OVER THE LEVE IN A SECTION A HUNDRED FEET WIDE", "sec": 1.014, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en020_N.wav", "text": "WATER IS SPILLING OVER THE LEVI AND ASSECTONG A HUNDRED FEET WIDE", "sec": 1.006, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en020_R.wav", "text": "WATER IS SPILLING OVER THE LEGI AND ASECTION OF HIDRED FEET WIDE", "sec": 0.995, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en021_B.wav", "text": "SOME FESTIVALS HAVE SPECIAL CAMPING AREAS FOR FAMILIES WITH YOUNG CHILDREN", "sec": 1.124, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en021_C0.wav", "text": "SOME FESTIVALS HAVE SPECIAL CAMPING AREAS FOR FAMILIES WITH YOUNG CHILDREN", "sec": 1.121, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en021_N.wav", "text": "SOME FESTIVALS HAVE SPECIAL CANTN AREAS FOR FAMILIES WITH YOUNG CHILDREN", "sec": 1.065, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en021_R.wav", "text": "SOME VESSELS HAD SPECIAL CAN VARIOS WERE BANDED WITH YOUNG CHILDREN", "sec": 1.063, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en022_B.wav", "text": "IT HAD BEEN SCHEDULED TO BE KEPT DOWN ON TODAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 0.996, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en022_C0.wav", "text": "IT HAD BEEN SCHEDULED TO BE KEPT DOWN ON TUESDAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 1.016, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en022_N.wav", "text": "AHEAD OFENO SCHEDULE TO DETETON ONTT STAVE OVER STATS OTRN AND EN O SEACOURT HEARING", "sec": 0.977, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en022_R.wav", "text": "A HAEN SCATED TO BE KEPT AN OS DECEITFUL WE STATE DOCTRINE VERSESGA", "sec": 1.047, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en023_B.wav", "text": "U S PESINANT GEORGE W BUSH WELCOMED THE ANNOUNCEMENT", "sec": 1.15, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en023_C0.wav", "text": "U S PRESIDENT GEORGE W BUSH WELCOMED THE ANNOUNCEMENT", "sec": 1.15, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en023_N.wav", "text": "YOU BES PRI GEORGE DUCCAN BUSH OTHEO", "sec": 1.184, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en023_R.wav", "text": "YOU MUST PARDON GEORGE DUME BLUSH AND WELCOME THE ANNOUNCEMENT", "sec": 1.109, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en024_B.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.757, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en024_C0.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.877, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en024_N.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES TO HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.853, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en024_R.wav", "text": "NEXT SOME SADNES PARTICULARLY ENGLISH STALE ASAY BARS THAT ALLOW A STIRRUF LEATHER TO FALL US FAMLY OF FULL VAGRANTS BY A CALLI RIR", "sec": 1.743, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en025_B.wav", "text": "IF YOU VISIT THE ARCTIC OR ANTARCTIC AREAS IN THE WINTER YOU WILL EXPERIENCE THE POLAR NIGHT WHICH MEANS THAT THE SUN DOESN'T RISE ABOVE THE HORIZON", "sec": 1.856, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en025_C0.wav", "text": "IF YOU VISIT THE ARCTIC OR ANTARCTIC AREAS IN THE WINTER YOU WILL EXPERIENCE THE POLAR NIGHT WHICH MEANS THAT THE SUN DOESN'T RISE ABOVE THE HORIZON", "sec": 1.936, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en025_N.wav", "text": "IF YOU VISIT THE ARCTIC OR ANTARCTIC AREAS IN THE WINTER YOU WILL EXPERIENCE THE POLAR NIGHT WHICH MEANS THAT THE SUN DOESN'T RISE ABOVE THE HORIZON", "sec": 1.718, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en025_R.wav", "text": "IF YOU VISIT THE ARCTIC OR ANTARCTIC VAREYS IN THE WINTER YOU OLE SPHERCE THOF POLAR NIGHT WHICH SEENS THAT THE SUN DOESN'T RISE ABOVE THE HORIZON", "sec": 1.748, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en026_B.wav", "text": "AND MANY CASES IM ROLLING ON A CAPR COURSE ABROAD CAN ACTUALLY IMPROVE YOUR CHANCES OF MOVING INT A HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 1.486, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en026_C0.wav", "text": "AND MANY CASES EMROLLING ON A GAP YOR COURSE ABROAD CAN ACTRALLY IMPROVE YOUR CHANCES OF MOVING INTO HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 1.487, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en026_N.wav", "text": "AND MANY CASES ARE ROLLING ON ACAFTIR COURSE ABROAD IN AT AN TOTER CHANCES OF MOVING HAS A HIGHER EDUCATION BACK IN THEIR HONE COUNTRY", "sec": 1.461, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en026_R.wav", "text": "AND MANY CASES OMOI I AFTER COURSE THAT BROTERNATIOAND CIKER CHANCES TAT WOS A HIGHER EDUCATION BACK IN HER HONE COUNTRY", "sec": 1.395, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en027_B.wav", "text": "CAME TO THE CONCLUSION DUE TO THE MULTITUDE OF POSITIVE COMMENTS AND ENCOURAGEMENTS SENTTOR BY BOTH FEMALE AND MALE INDIVIDUALS URGING THAT CONSTANSCEPTION MEDICATION BE CONSIDERED A MEDICAL NECESSITY", "sec": 1.951, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en027_C0.wav", "text": "CAME TO THIS CONCLUSION DUE TO THE MULTITUDE OF POSITIVE COMMENTS AND ENCOURAGEMENTS SENT TO HER BY BOTH FEMALE AND MALE INDIVIDUALS URGING THAT CONTRACEPTION MEDICATION BE CONSIDERED A MEDICAL NECESSITY", "sec": 1.918, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en027_N.wav", "text": "CAME TO THIS CONCLUSION DUE TO THE MULTITUDE OF POSITIVE COMMENTS AND ENCOURAGEMENTS ENTOR BY BOTH FEMALE AND MALE INDIVIDUALS URGING THAT CONSTACEPTIV MEDICAY SIOULD BE CONSIDERED A MEDICAL NECESSITY", "sec": 1.891, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en027_R.wav", "text": "HATO THIS CONCLUSION DUE TO THE MULTITUDE OF PATER COMMENTS AN INCURAGE EN SENT TO HER BY BOTH FEMALE AND MALE INDIVIDUAL SPURGON THAT HALP ESETOL MEDITATION HE CONSIDERED A MEDICAL NECESSITY", "sec": 1.961, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en028_B.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THES SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 1.897, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en028_C0.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THE SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 1.953, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en028_N.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TALE OF A YOUNG DINOSAUR THE SAMPLE SHOWS ADULL FOPINC AND NOT A CHICK NOL", "sec": 1.856, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en028_R.wav", "text": "THE RESEARCHER SUGGESTED THAT EVEN THOUGH THIS IS EFEL OF THE IS THE SELIN SOS ADULL PUS AND NOT JU OW", "sec": 1.843, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en029_B.wav", "text": "IT WARNS NO ONE CAN GUARANTEE THAT ANY COURSE OF ACTION IN OUR RACK AT THIS POINT WILL STOP SECRETARIAN WARD FAIR GROWING BALANCE OR SLIDE TOWARDS CHAOS", "sec": 1.764, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en029_C0.wav", "text": "IT WARNS NO ONE CAN GUARANTEE THAT ANY COURSE OF ACTION IN OUR RACK AT THIS POINT WILL STOP SECRETARIAN WARD FARE GROWING VIOLENCE OR SLIDE TOWARDS CHAOS", "sec": 1.696, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en029_N.wav", "text": "IT WARNS NO ONE CAN GUARANTEE THAT ANY COURSE OF ACTION IN O RACK AT THIS POINT WILL STOP SECRETARY WARFARS ROWING BOUTIN TOA SLIDE TOWARDS CAO", "sec": 1.752, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/en029_R.wav", "text": "IT WAS NO ONE CAN GUARANTEE THAT ANY HORSE OF ACTION IN OUR RETAT THIS FINAL STOT SANETARY WARFARE GON BOT TRUS SIDE TOWARDS CHAOS", "sec": 1.888, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_null/ko000_B.wav", "text": "이 승미로 마을을 선택하는 데 삼십 분을 투자에만 합니다", "sec": 1.656, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/en000_B.wav", "text": "NATURALISTS AND PHILOSOPHERS SPOKAS ON CLASSICAL TEXTS AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.458, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en000_C0.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUSED ON CLASSICAL TEXT AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.316, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en000_N.wav", "text": "NATURALISTS AND PHILOSOPHERS VOTUS ON PASSICAL TERSIAN THE VOSICULAR ON THE BIBLE AND BATME", "sec": 1.288, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en000_R.wav", "text": "NOW TELIE THA BLAS TA PO FORT THA SONG LEFT FOR PITS AND EV RECEIVE E DER ON THE FIVE HOLD LINE", "sec": 1.37, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en002_B.wav", "text": "HOWEVER MOST LINES ARE INDICATED ONLY IN CATELAND BECAUSE IT IS ESTABLISHED BY LAW OF THE FIRST OFFICIAL LINGLET", "sec": 1.343, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en002_C0.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATALAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 1.289, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en002_N.wav", "text": "HOWEVER MOST SINS CARINDIT YOWOLD ONLY ASPATIAN BECAUSE IT ISSTABLISHED BY LAW AS A FISTOFICIAL MONIAGE", "sec": 1.339, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en002_R.wav", "text": "HOWEVER MOST LIGHTS ARE NOT ONLY A TRIFLING PEENTEN AN E SAVAGE BINAIS WITH IS DECISION", "sec": 1.289, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en004_B.wav", "text": "CREDITLY BRAIN TE O J M SIMON REMARKS THE COMPANY STARTED WHEN HIS FLOOR BELL WENT A AUDIBOLT FROM HIS SHOP AND HIS GAROGE", "sec": 2.391, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en004_C0.wav", "text": "PREVIOUSLY BRING CE O JM SIMONO REMARKS THE COMPANY STARTED WHEN HIS DOOR BELL WASNT AUDIBLE FROM HIS SHOP AND ITS GARAGE", "sec": 2.5, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en004_N.wav", "text": "PREVIOUSLY RING STICKY O JAME SIMON  WHAN MARCE THE COMPANY STARTED WHEN MIS DORGA OT AN AUDIBLE IS SIN I SHOUT TO MEDESTA OWGE", "sec": 2.417, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en004_R.wav", "text": "BADS THAY FILAS BO JN SANGAS GAMAN AND THUMPY TART WHEN HIS WIS HALLD AND HEARD THE SPOTEN HIS LITTLE DOSH", "sec": 2.526, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en006_B.wav", "text": "HIS ONE THOUSAND SAMPLES THE MAGNIFICENT GREAT EVE FY SWEDISH KING BY DAVID CONKER ESRALD AND TWO THOUSAND WHICH IS LISTED IN THE GINNETH BOOK OF WORLD RECORD", "sec": 2.105, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en006_C0.wav", "text": "HIS ONE THOUSANDTH STAMP WAS THE MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID CONKER ESTRAL AN TWO THOUSAND WHICH IS LISTED IN THE GINNIS BOOK OF WORLD RECORDS", "sec": 2.157, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en006_N.wav", "text": "LA HIS ONE THOUSANDTH STAMP WAS A MAGNIFICENT GRAY CONVIS INDISH TUSE BY DAVID CONGER SRA AND TWO THOUSAND WHICHIS LISTED IN THE GENUS WAY COOPRAL RECORDS", "sec": 2.117, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en006_R.wav", "text": "E SATODON STILS MAGNIFICENT PRETTY FRESH LETI WHEREIE AHER GARO ETOALAN I SHE LISTEND IT HAD BEEN IS LOVE OF LITL BIRDS", "sec": 2.203, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en008_B.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE J V BALL NINETEEN NINETY FIVE", "sec": 1.649, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en008_C0.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE JAMES  DALL NINETEEN NINETY FIVE", "sec": 1.632, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en008_N.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MODIVATIONS FOR INTERNET USE CHAIN TO TA NINETEEN NINETY FIVE", "sec": 1.717, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en008_R.wav", "text": "PEANDARETTEN BLOL DASHOS AND GOS TO TTPO YOU AGES BEAR YOUR ENEMIES DANDY'S CALL HAS TE ME FIE", "sec": 1.649, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en010_B.wav", "text": "WUSH FOLKMAN GORDON GANDRO CAUSED NORTH COREA PLAGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARINVASION OF THE KOREAN PENINSULAS", "sec": 2.347, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en010_C0.wav", "text": "BUSH SPOKESMAN GORDON JONDRO CALLED NORTH KOREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE DE NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 2.355, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en010_N.wav", "text": "BUSH FALTERIN GORDON GANDRO CALLS LUSTRIAS PLEGE A MAJOR STATUTE ON THE GOAL OF ACHIEVING THE BARE HIABLE THE NUCLEARSATION OF THE FARIAN SEMENSAITE", "sec": 2.114, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en010_R.wav", "text": "WHICH STALSMAN'S WORKIN SANRE I'LL GET A TRASLE AND ENSET BOS O WOLT I CHEATING THE PUREFI EOFL IMAGINES NOTHING FOR METINS", "sec": 2.274, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en012_B.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE COLLAR", "sec": 1.709, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en012_C0.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CARS", "sec": 1.735, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en012_N.wav", "text": "S IN THE DYNAMIC TRANSPORT SHUTTLE EVERYONE IS A SHOPAR CONNECTED WITH INSERPORTING A TRAN CORTISON BASE ON PIVAT COLONS", "sec": 1.78, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en012_R.wav", "text": "ANNSA METAN FOSO FERTAOGA SHOW GOOD TG THIS FIFTY POINTIN HAZARDS WIT THE BRIN SPA HARDY OF OZ", "sec": 1.714, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en014_B.wav", "text": "VALUES OF YEARS AGO A MAN CALLED ARISTAR CHAS HAD THAT THE SOLAR SYSTEM RULED AROUND THE SIN", "sec": 1.884, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en014_C0.wav", "text": "THOUSANDS OF YEARS AGO A MAN CALLED ARISTARCUS SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 1.836, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en014_N.wav", "text": "RAT CANSON HAD LIVED YEARS AT THEONAND PAED HENRTA CHAS CAVER SAID THAT FOR FOSCIAE BEROUND SANA", "sec": 1.849, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en014_R.wav", "text": "NOT SENCES DEVIE WIT THE LONG ANA BOL O BISTIRE CHILLS THAT IS THEHA SLOWLY SESTING MINTUMAR IS SAVA", "sec": 2.016, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en016_B.wav", "text": "THE MAIN LOCAL BEER IS LUNDE ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS HOLT MANTA", "sec": 1.903, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en016_C0.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTA", "sec": 1.996, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en016_N.wav", "text": "THE MAIN MOLCIVER AN SAMB ONE Y BOD IS NOT A COMPLEX ER BUT PRESENT A REFRESHING THE OTHER WOTO VER OOLD MAN TAVA", "sec": 1.918, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en016_R.wav", "text": "A MAN ONTO BER DISTANTLD ONE IS CRATE AMERS DEAR TO ASSIST AND REFRESH IT TEBETENBOLTED NE SO MASTER", "sec": 1.869, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en018_B.wav", "text": "ACCORDING TO PELESE THE DRIVER OF THE VEHICLE THAT HID THE PHOTOGRAPHER IS UNLIKELY TO FACE IML CHARGED AND HAVIT", "sec": 1.451, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en018_C0.wav", "text": "ACCORDING TO THE POLICE THE DRIVER OF THE VEHICLE THAT HIT THE PHOTOGRAPHER IS UNLIKELY TO FACE CRIML CHARLES O SHERMAN", "sec": 1.479, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en018_N.wav", "text": "A PRICE OF GLEE OEB THE LES ESET LEG OF THE CAR WAS ON THE WAKING OF THE SPACE ONLY TRAILING PAS ON HE SITA", "sec": 1.404, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en018_R.wav", "text": "BE OT TIS IF YOURELIEVE DENTILATE WITH THE DAR BIRDS ISN'T IT LIKELY ESAN WI HERIT", "sec": 1.419, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en020_B.wav", "text": "WATER IS STILLING A LITTLE LEVI AND AFFECTIONG O FISHES FEET WIDE", "sec": 0.998, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en020_C0.wav", "text": "WATER IS SPILLING OVER THE LEVE IN A SECTION A HUNDRED FEET WIDE", "sec": 0.967, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en020_N.wav", "text": "WATER IS SPILLING OVER THE LEG EYES AND AS SETCHING OFTEP Y", "sec": 0.978, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en020_R.wav", "text": "WARIS COMY HO IN THE LETER AND H SITMES OF SPEED WAS", "sec": 1.005, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en022_B.wav", "text": "IT HAD BEEN SCHEDULED TO BE KEPT THEN ON TO FATLE WITH DAVED AFTERAN EMERGENCY QUART YEALY", "sec": 1.047, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en022_C0.wav", "text": "IT HAD BEEN SCHEDULED TO BE KEPT DOWN ON TUESDAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 1.023, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en022_N.wav", "text": "TANONKED TO BE KEPT IN UNTI MARIFA WAS STAVED AP PRN MAGESY COURT HELIN", "sec": 1.028, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en022_R.wav", "text": "AHEWOD FAL TI KETTENANC TE SAF WAS TO BACK TO EGERSES TO PORT LEE", "sec": 1.025, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en024_B.wav", "text": "NEXT COMES BATTLES PARTICULARLY ENGLISH STYDLES A HAV THICKY BARK THAT ALLOW A SYRUP LEATHER THE FALL OF HE SADTLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 2.003, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en024_C0.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY VARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 2.0, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en024_N.wav", "text": "NEXT S THADLES PARTICULARLY PINGLISH SETTLED AND DEPDYFERS THAT ALLOW WITH SYRUP LEATHER TO FALL OFF THE STITLE IF PULLED BACKWARDS BY A FOLLING RIHT ARROW", "sec": 1.98, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en024_R.wav", "text": "THE NEST ON BED THIRTEEN HUNDRED EIGHTEEN WAS ATAL TOO BUSY THE OT ENROLLS NO CLUDED THE FOT WAS A THE FULL PIAS FIGHT TER", "sec": 1.894, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en026_B.wav", "text": "IN MANY CASES AN ROLLING ON A CAPAR COURSE ABROAD CONNECT LY IMPLOV OUR CHANCES AND MOVING IT A HIGHER EDUCATION BACK IN YOUR OME COUNTRIES", "sec": 1.487, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en026_C0.wav", "text": "AN MANY CASES ENROLLING ON A GAP HERE COURSE ABROAD CAN ACTRALLY IMPROVE YOUR CHANCES OF MOVING INTO HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 1.449, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en026_N.wav", "text": "IHAD MANY PLACES IN LONLY ICAT SET FORTH ABOT CONNA BYRIGE HOUSET AMOI WAS A HIGH REPUTATION BACK UNDERMON PANFET", "sec": 1.515, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en026_R.wav", "text": "AND TEDY CA O DELIAN EPICRHOST OF OFFEINSIN TEPUTSES BAT WE WESIR ECIN INO WE FE", "sec": 1.632, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en028_B.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF THE YOUNG DINOSAUR THE SAMPLES SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 2.098, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en028_C0.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THE SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 1.986, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en028_N.wav", "text": "THE RESEARCHERS SUGGESTED LIED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSOI THE SAMPLE SHOWS A DOLF TICH AND NOT A SHIP'S TAIL", "sec": 1.969, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/en028_R.wav", "text": "MOBET INTERS SA JACK THE TIN BOLTI IS TE SEAL OF TE DON THE THANG E SURE THE NOTE MAN CANOT SIST TEL", "sec": 1.951, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_enhance/ko000_B.wav", "text": "이 승미로 마을을 선택하는 데 삼십 분을 쿠자에만 합니다", "sec": 1.966, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko000_C0.wav", "text": "이 승미로 마을을 산택하는데 삼십 분을 투자할 만 합니다", "sec": 1.678, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko000_N.wav", "text": "이 승미로 마을을 산택하는데 삼십 분을 찾아일만 합니다", "sec": 2.123, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko000_R.wav", "text": "이 히 아마옥 사측 지견대 있서 시플을 트짜려면 하니다", "sec": 1.87, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko002_B.wav", "text": "바다 학원은 과발 팔지 하으며 무평트한 방원대 초로 사집한다", "sec": 1.272, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko002_C0.wav", "text": "바다 학원은 과발에 살지 않으며 무렇캠프턴 적 강하기초로 서집한다", "sec": 1.275, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko002_N.wav", "text": "아자 학원은 아담 살게 안으며 벌 벤직선  무 자원주 치에 첫지 평단하요", "sec": 1.234, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko002_R.wav", "text": "박와은 말라 휴에서 아는 한 어떤택슨 기업 너노네 짚 어정다", "sec": 1.203, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko004_B.wav", "text": "윗세 과학사 데이터가 거대규모의 편소 여에는 기난 이백 만 년 더안 인류의 비하를 거았던 안정적인 살태에서 택신권을 보안했점을 보여 줍니다", "sec": 1.937, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko004_C0.wav", "text": "이제 과학자 페이터가 거대한 규모의 폐스링들는 지난 이백 만 년 동안 인류의 지나를 놓았던 안정적인 상태에서 생물권을 보안했씀을 보여 줍니다", "sec": 1.939, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko004_N.wav", "text": "기자 파학적 수입터가 법영기월의 평필리 소는 이날 이백 만년 풀한 니유 진나를 보아쳐 안정태직 살태에서 땡문권을 권안을 짜도 보여 점이어 나 죠", "sec": 1.958, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko004_R.wav", "text": "이는 아파트에 겹파가성 라우리벌의 책임 금객들 진하 칠 천 포 진률 비어를 모고스 등 뜨경도 습계가 해세 인분이 놀나가야 하습 다", "sec": 2.008, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko006_B.wav", "text": "대부분 학생들이 가장 비산적인 청준님으로 블로을 작가는 비판을 피하기 위해 그식기를 향상시키려고 노력하기 시작한다", "sec": 2.085, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko006_C0.wav", "text": "대부분 학생들이 가장 비판적인 청조님으로 블로을작가는 비판을 피하기 위해 그체기를 향상시키려고 노력하기 시작합니다", "sec": 2.211, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko006_N.wav", "text": "대부분 학생들이 가장 비판적인 청조링도 물로우자관의 비판의 피하기 위해 두시기를 항상시키를 져어 싸기 시작했니다", "sec": 2.158, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko006_R.wav", "text": "내정으은 했을 일기 사실 뒷 권적 신시인으로 무서 살단낸 뒤한 티아일대애 벌사인 헬터스를 뤄어돌법가을이 하는편다", "sec": 2.131, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko008_B.wav", "text": "첫대 회사는 의원을 빨리 베달해주는 대가로 많은 보수를 받습니다 종전 업무서료 진급 조리를 위한 산품이라 예비부 소의 경우에는 시간이 매우 중요합니다", "sec": 2.748, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko008_C0.wav", "text": "택배 회사는 물건을 빨리 베달해 주는 대가로 많은 보수를 갔습니다 종전 업무서료 기급 조리를 위한 상품이나 예비 부품의 경우에는 시간이 매우 중요합니다", "sec": 2.68, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko008_N.wav", "text": "십다뜻트 회사는 의원을 빨리 배달해 주는 대가로 와서 많은 보스를 받습니다 절세 업느 서류진급 조리를 위한 찬소법이나 센태일리 모움맥이 오해는 시간 매우 주함다", "sec": 2.693, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko008_R.wav", "text": "회해자는 노부에서 일리 나야할 주요일 될까로 마 기시를 갔습니라 노조 나 곳 멀은 지곳 이 열 슬도미나 게 로일리던 시자일데 오 심한", "sec": 2.571, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko010_B.wav", "text": "수고기 재품들은 배량 생산된 유사제품들 만습 나지 않지라도 골동 부으로 정해할 수 있을 것입니다", "sec": 2.644, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko010_C0.wav", "text": "수고이 재품들은 대량 생산된 유사 제품들 만큼을 날지 않을지라도 걸도 부으로 정리할 수 있을 것입니다", "sec": 2.61, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko010_N.wav", "text": "이처 에서 두국유 제품 미인 배량 진산 된 이사 제품들만 찬말지 않을거나서 불통두으로 정할 수요스을 졌습니  다", "sec": 2.521, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko010_R.wav", "text": "친노일스지 고열 파한 심상률 여다든늘 하우 찌 않은날지 하 농컨 술번도 마 주을 주십 서 전이 나", "sec": 2.672, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko012_B.wav", "text": "사회는 물의 양에 따라 대직하거나 물게 될 수 있다", "sec": 1.737, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko012_C0.wav", "text": "사지는 물의 양에 따라 퇴직 하거나 놓게 될 수 있다", "sec": 1.753, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko012_N.wav", "text": "에서 간한차량은 물을 양에 따라 퇴직 좌거나 돌게 배 수 있다", "sec": 1.786, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko012_R.wav", "text": "차해 동부에 나고 이탈라오에 대 지서와 이께 센 수수 일까", "sec": 1.717, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko014_B.wav", "text": "귀스객 풀 시 가지 법된관들이 따타나지 않자 간반에 광범이한 약할이 제력되었싸고 전했있습니다", "sec": 2.446, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko014_C0.wav", "text": "귀텍트 시사지의 법 집은관들이 따하지 않자 간반에 광범이한 약찰이 계속되었다고 전했 습니다", "sec": 2.512, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko014_N.wav", "text": "이주트 들시가 지 법생과 대들이 파트하지 않자 이 장반을 광범위한 약달리 세시다 보전는 있습 손해은다", "sec": 2.46, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko014_R.wav", "text": "리 십플 시달셰 버스트아올베이에다 타나제 안않자 강남에 가벼 운 일린 안장면 새새기 하고 쓰일 습니다", "sec": 2.473, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko016_B.wav", "text": "대부분의 경우 해외 게시어쿠스에 등록하면 실제로 고속에서 고증두에게 진각할 가능성 모을빛 수 있습니다", "sec": 2.079, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko016_C0.wav", "text": "대부분의 경우 해외 게이어 쿠스에 등록하면 실제로 고국에서 고등교육게 진학할 가능성을 높일 수 있습니다", "sec": 2.094, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko016_N.wav", "text": "대부분의 경우 해외 게지어쿠스에 등록하향 실제로 고습에서 고등을을게 진약할 가능점은 그을 수시", "sec": 2.026, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko016_R.wav", "text": "엘완성의 병우 수열 게인기 할 더스이드는 다 실제로 고빼이자부의 투료도이에 시각해 가을성며 된빚수 있습니다", "sec": 2.082, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko018_B.wav", "text": "고폭풍 진역 장비를 낙긴 정체들이 마자으 지입해 최우포스에 기용하면 수감자들을 코으로 몰란 웃뜻니다", "sec": 1.723, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko018_C0.wav", "text": "고폭등 진학 장비를 갖춘 경체들이 마당물 진입해 최루가을 이용하여 수방자들을 코으로 몰러나습니다", "sec": 1.844, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko018_N.wav", "text": "고스풍 진압장기를 나춘 경체들이 마아 물을 치 트 최롭사세기 여하연 수간자들을 도으로 묘러놓을이에", "sec": 1.806, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko018_R.wav", "text": "최히 진역 달린 라지 문체들이 마음물 지는 실우발스 이롯의  스퍼대면세 부으로 검나왔습", "sec": 1.767, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko020_B.wav", "text": "필리핀 정국의 사용된 미국 제국 수 전쟁기요은 히핀인 자신들에 의해 지급되다", "sec": 2.412, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko020_C0.wav", "text": "필리핀 정국에 사용된 미국 재국 주의 전쟁기용은 필리핀인 자신들에 의해 지급되었다", "sec": 2.361, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko020_N.wav", "text": "애들 디피 전목에 사용된 미국 체 제히의 전쟁 기육은 히스핀는 자신들의 의 지급되었다", "sec": 2.421, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko020_R.wav", "text": "키실 정 회 사련의 인인 신행지 있이미 디어할 테니팀 사신세에 의해 실속 때마", "sec": 2.35, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko022_B.wav", "text": "경찰에 따르면 사진지자를 친 차량의 운전자는 성사 소발을 당할 가능성이 나다", "sec": 2.233, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko022_C0.wav", "text": "경찰에 따르면 사진기자를 진 차장의 운전자는 형사 고발을 당할 가능성이 났다", "sec": 2.144, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko022_N.wav", "text": "경찰에 따르면 차진 제자리진 차량의 온전단는 평사 고발에 강아 자는성이 맡다", "sec": 2.14, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko022_R.wav", "text": "전 강실로서에는 생인주자 일신 스차일의 민정단는 처하 전마일 문화하센 터 이 같다", "sec": 2.169, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko024_B.wav", "text": "현지 당국은 그 발전소 있근 주민들에게 실뢰 머물며 에어컨을 끌고 수손물을 맛일말라고 고하고 있다", "sec": 2.94, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko024_C0.wav", "text": "현지 당국은 그 발전소 인근 주민들에게 신뢰 머으며 에어컨을 끌고 수동물을 마시지 말라고 정고하고 있다", "sec": 2.887, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko024_N.wav", "text": "파시 반급은 그 발전초인등 주민들에게 신뢰 머은려 에어컨을 쓰고 행속물을 맛쓰지 말라고 경부가 보있최단 헤가 다서  지 말않니다", "sec": 2.899, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko024_R.wav", "text": "컨치 자은 왜 한전이 이 해지이들게 실뢰 어 의약 진을 했교어 스를 마수식하다다서 모아가다", "sec": 2.876, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko026_B.wav", "text": "이 시점에서 이라크의 행국이 정파적인 전쟁이나 폭명이 증가하는 걸 후은 혼보에 상처을 맞았 수 있다는 데 보장은 없다", "sec": 1.711, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko026_C0.wav", "text": "이 시점에서 이라크의 행국이 정파적인 전쟁생이나 폭력에 증가하는 것 혹은 혼보에 상태를 맞없수 있다는 데 보다은 없다", "sec": 1.624, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko026_N.wav", "text": "또며 훨씀피 귀시스 부백 일 라프의 행후의 좀퍼저을 텐데문나 페임맥이 증가하는 거 포수 손버제 상찰를 아홉배있싼하는 이데 대단은했다", "sec": 1.662, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko026_R.wav", "text": "이 신터들에 결발 있음 동예인 하우더에 생부냐 문들이 뒤나오 소포내는 언어 자 알들 내주자요", "sec": 1.711, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko028_B.wav", "text": "도아프리카에 사들는 아프리카 종부 여원을 따라 인도양이 자리 잡고 있다", "sec": 2.046, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko028_C0.wav", "text": "로아프리카에 사들은 아프리카 동부 전원을 따라 인도양에 자리 잡고 있다", "sec": 2.02, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko028_N.wav", "text": "모 아프리카이 사들은 아프리카등 일부 전하는 따라 인부 양에 진짚고 기다어 임어다", "sec": 2.097, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_enhance/ko028_R.wav", "text": "구활이천 십 칠 팔 생를 마크이 찬 두미국 단생을 아 미 무한 이 작을 고 였다", "sec": 2.128, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/en000_B.wav", "text": "NATURALISTS AND PHILOSOPHERS POKE  ON CLASSICAL TEXTS AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.34, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en000_C0.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUSED ON CLASSICAL TEXT AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.345, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en000_N.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUS ON TRASTICAL TEXT AND FAVORITULE ON THE BIBLE IN LATIN", "sec": 1.292, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en000_R.wav", "text": "NATURALIST IN PHILOSOPHES LOCUS ON CLASSICAL TEXT AND IN BOOK'S DICTION WORK ON THE BIBEL AND GLATIN", "sec": 1.284, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en002_B.wav", "text": "HOWEVER MOST SINES ARE INDICATED ONLY IN CATALAND BECAUSE TIT ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 1.392, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en002_C0.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CANOLAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 1.373, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en002_N.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN S PINOMON BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST FANDITIAL MONTEV", "sec": 1.377, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en002_R.wav", "text": "HOWEVER MOST SINS ARE DICTATED ONLY A CANOLAN BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 1.369, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en004_B.wav", "text": "PREVIOUSLY RINTE O JNE SIMON REMARKS THE COMPANY STARTED WHEN HIS DOOR BELL WAS AUDIBLE FROM HIS SHOP IN HIS GARAGE", "sec": 2.626, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en004_C0.wav", "text": "PREVIOUSLY RING CE O JAME SIMONO REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL WAS ' AUDIBLE FROM HIS SHOP IN ITS GARAGE", "sec": 2.495, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en004_N.wav", "text": "PREVIOUSLY IN C O JANE SILENOEMARK THE COMES TATEST ARTES WHEN HIS DOOR BELL RINS AN AUDIBLE SAMIS SLIT", "sec": 2.485, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en004_R.wav", "text": "PREVIOUSLY RENC O JAN SANO REMARKED HE TRUMPETY SARY WHEN HIS DOOR GALOP TE AUDIBLE FROM HIS SHOP IND HIS GOO", "sec": 2.488, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en006_B.wav", "text": "HIS ONE THOUSAND SAMPLES A MAGNIFICENT GREAT DEED BY SWEDISH KING BY DAVID CONQER ESTERAL AND TWO THOUSAND WHICH IS LITTED IN THE GENUS BOOK OF WORLD RECORD", "sec": 2.105, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en006_C0.wav", "text": "HIS ONE THOUSANDTH STAMP WAS THE MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID CONKER ESTRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINNIS BOOK OF WORLD RECORDS", "sec": 2.052, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en006_N.wav", "text": "HIS ONE THOUSANDTH STAMP WAT A MAGNIFICENT GRAT BOONS BY SWEDISH KINGS BY DAVID PONTER ETRAM AND TWO THOUSAND WHICH HEVLISTED IN THE GENIS BOOK OF WORLD REFERENCE", "sec": 2.168, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en006_R.wav", "text": "HIS ONE THOUSAND CE A MAGNIFICENT GREAT DEED BY SWEDISH FIENDS LIATAT CONVER AFTER ALL AN TWO THOUSAND WILD BE LISTED INAGES BOOK OF MORAL RECORDS", "sec": 2.083, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en008_B.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE JAMES DE THALL NINETEEN NINETY FIVE", "sec": 1.852, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en008_C0.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE JAMES TALL NINETEEN NINETY FIVE", "sec": 1.743, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en008_N.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MODIVATIONS FOR INTENET USE JA TTA TWENTY NINY FIVE", "sec": 1.71, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en008_R.wav", "text": "FOR EXAMPLE LEARNING A SOCIABLE DICTION A SUGGESTED AS I  MORASES FORENINGAT NES GETOT NINETEEN NINETY FIVE", "sec": 1.786, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en010_B.wav", "text": "BUSH SPOKESMAN GORDON GONDRO CALLED NORTH COREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 2.285, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en010_C0.wav", "text": "BUSH SPOKESMAN GORDON JONDRO CALLED NORTH COREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 2.28, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en010_N.wav", "text": "BUSH FOLKSMAN GORDON GIANDRO CALLS MORSPURIA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE V NUCLEARIZATION OF THE PARIAN PENINSULA", "sec": 2.372, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en010_R.wav", "text": "BUSH SPOKESMAN HORDY JARNGOR CALLED MOCORIOS PLACE AND MAD YOUR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 2.282, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en012_B.wav", "text": "IN THE DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASE ON PRIVATE CAR", "sec": 1.818, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en012_C0.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CARS", "sec": 1.727, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en012_N.wav", "text": "IN THE DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SOWWAS CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASED ON FIRTHAT COTOSINSE", "sec": 1.804, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en012_R.wav", "text": "IN THE SINETIC TRANSPORT TEVL EVERYONE IS SHOW CONNECTED WITH AND SUPPORTED IN TERINFLUENT SYSTEM BASED ON MARGET CAUS", "sec": 1.786, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en014_B.wav", "text": "THOUSANDS OF YEARS AGO A MAN CALLED RISTAR SHES SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 1.891, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en014_C0.wav", "text": "THOUSANDS OF YEARS AGO A MAN CALLED ARISTACUS SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 2.044, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en014_N.wav", "text": "THOUSANDS LEFERS AGO ON THE END OF THE POLL BY TIS TARK SHOS SAID THAT THE SOLE EISTING MOVED AROUND THE SON", "sec": 1.938, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en014_R.wav", "text": "THOUSANDS OF YEARS AGO A MAN HALL ON TISITE SOS SATO SOESAN MOVED AROUND SONE", "sec": 1.936, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en016_B.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTA", "sec": 2.138, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en016_C0.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTA", "sec": 2.0, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en016_N.wav", "text": "THE MAIN LOCAL BEAR IS NUMBER ONE IT IS NOT A COMPLEX BEARD BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEARD IS CALLED MANT", "sec": 2.045, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en016_R.wav", "text": "THE MAOVER BEER IS LITLE ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTIME", "sec": 1.993, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en018_B.wav", "text": "THE CORIENS OF POLICE THE DRAGGER OF THE VEHICLE THAT HIT THE PHOTOGRAPHER IS UNLIKELY THE FAT GOW MORE CHARGING", "sec": 1.471, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en018_C0.wav", "text": "ACCORDING TO THE POLICE THE DRIVER OF THE VEHICLE THAT HIT THE PHOTOGRAPHER IS UNLIKELY TO FACE CRIMINAL CHARGE", "sec": 1.532, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en018_N.wav", "text": "ACCORDING TO POLICE THE DRIVER OF THE BUG WAS AT GREAT IFTECOE AN IS UNLIKELY TO FACE HARMNO TROBE", "sec": 1.421, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en018_R.wav", "text": "FOR E TO TLES TO TRIAND MAT THE BUCLE THAT HID TETARBE IS UNWIK FACE FOMCOME", "sec": 1.434, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en020_B.wav", "text": "WATER IS FILLING OVER THE LEAD BAG IN A SECTION A HUNDRED FEET WIDE", "sec": 1.045, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en020_C0.wav", "text": "WATER IS SPILLING OVER THE LAMBI IN A SECTION A HUNDRED FEET WIDE", "sec": 1.039, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en020_N.wav", "text": "WATER IS FILLING OVER THE LEVI AND A SECTION A HUNDRED FEET WIDE", "sec": 1.026, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en020_R.wav", "text": "WATER IS SKILLING OVER THE LEVA AND A SECTION OHUNDRED FEET WIDE", "sec": 0.983, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en022_B.wav", "text": "AHAD BEEN SCHEDULED TO BE KEPT DON ON TOESDAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 0.998, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en022_C0.wav", "text": "IT HAD BEEN SCHEDULED TO BE KEPT DOWN ON TUESDAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 1.0, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en022_N.wav", "text": "ABENED POBITETAONSON TAVE WAS STATED AFTER AN IMERGENCY COURT HEALING", "sec": 1.049, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en022_R.wav", "text": "IT HAD BEEN SCHEDULED TO BE KEPT UNNOWN TO THE SFATL OF THE STAT DOCTRIA EMERGENCY COURT UIN", "sec": 0.981, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en024_B.wav", "text": "NECX E SADDLED PARTICULARLY ENGLISH SADDLE THAT HAVE FIFETY BARS THAT ALLOW WITH STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.745, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en024_C0.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW IT STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.806, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en024_N.wav", "text": "NEX THE SADDLES PARTICULARLY ENGLISH SADDLE A HAV SAFETY PARS TATABOUT WITH STIRRUP LEATHER TO FALL UP THE SADLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.874, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en024_R.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLE O A SAFETY BORSE THAT ALLOW A STIRRUP LEATURE TO PULL UP TE SADDLE IN PULL BAAN STY OLLING AREAR", "sec": 1.79, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en026_B.wav", "text": "IN MANY CASES HE'M OLLY ON A CAP PURE COURSE ABROAD CAN ACTRALLY IMPROVE YOUR CHANCES OF MOVING INTO HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 1.58, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en026_C0.wav", "text": "AND MANY CASES EM ROLLING ON A GAP YOUR COURSE ABROAD CONNACTUALLY IMPROVE YOUR CHANCES OF MOVING AT A HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 1.506, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en026_N.wav", "text": "CON MANY THESIS AND WILLINGA ATTACK THE POISE OBOT CONNECTTE INFEE CHANCES I WE ANTS A HIGHER EDUCATION BACK IN ER OWN COUNTRY", "sec": 1.588, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en026_R.wav", "text": "IN MANY CASES E ROLLING ON A CAPTURED FORSE ABOTON ASL IFO TEUR CHANCES THAT WILL LEAD A HIGHER EDUCATION BACK IN THOUR HONE COUNTRY", "sec": 1.604, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en028_B.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THE SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 1.93, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en028_C0.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THE SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 1.848, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en028_N.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THE SAMPLE SHOWS A DULL FLUENT AND NOT A CHICK'S TAIL", "sec": 2.014, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/en028_R.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH VISIT THE TAIL OF A YOUNG MITE THER FENTMOS TO CADULT FOIGE AN NINE SHI S", "sec": 1.918, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_voicefixer/ko000_B.wav", "text": "이 숨리로 마을을 산택 하는 데 삼십 분을 투자에만 합니다", "sec": 1.766, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko000_C0.wav", "text": "이 숨미로 마을을 산택하는 데 삼십 분을 투자에만 합니다", "sec": 1.722, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko000_N.wav", "text": "이 숨미로 마을일 삼택 적는여 삼십 분을 투자할만 합니다", "sec": 1.686, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko000_R.wav", "text": "이 시미후은 마일 전택하데 신십 분에 크사에만 합니다", "sec": 1.695, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko002_B.wav", "text": "과다 학원은 받다 탈지 않느며 무 행트턴 접 가하에 주로 서식한다", "sec": 1.262, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko002_C0.wav", "text": "바다 학원 받아 살지 않으며 몇 캠프턴 목적 당억에에 주로 서집한다", "sec": 1.236, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko002_N.wav", "text": "바다 학원에 과발 탈지 않으며 머품트한 맞정 방업게 지로 서집한다", "sec": 1.256, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko002_R.wav", "text": "아다 오는 바다 생지 않을경 무 평트폰 쪽 강업기에 지도 서식한다", "sec": 1.301, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko004_B.wav", "text": "이제 과학자 데이터가 거당 규모의 천소 경들는 지난 이백 만 전 동은 인휴의 지나를 도합서 안정적인 상태에서 핵물권을 보안했수을 보여 줍니다", "sec": 2.012, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko004_C0.wav", "text": "이제 과학적 데이터가 거당 규모 편소 경제는 지난 이백 만 년 동은 인수의 지나를 도았던 안정적인 상태에서 생물권을 보안했음을 보여 줍니다", "sec": 2.018, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko004_N.wav", "text": "이대 과학자 데이터가 법안 주보의 천프 경제는 지난 이백 만 년 동안 틴주의 비하를 보왔한 반정택인 파트에서 핵글권을 고안 려져 보여됩니다", "sec": 2.107, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko004_R.wav", "text": "이제 과학교 게이터가 법상 외부의 최수 경들는 지난 이백 만는 뿐분 인주의 지난을 법았한 반명 등이 향될를 더 생글까을 보안할수을 보여 줍니다", "sec": 1.872, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko006_B.wav", "text": "대부분 학생들이 가장 비판적인 청준님으로 블로그 작가는 비판을 피하기 위해 그식기를 향상시키려고 노력하기 시작합니다", "sec": 2.333, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko006_C0.wav", "text": "대부분 학생들이 가장 비판적인 청중임으로 블로을작자는 비판을 피하기 위해 그치기를 향상시키려고 노력하기 시작합니다", "sec": 2.28, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko006_N.wav", "text": "대부분 학생들이 가장 비판적인 청주인으로 블로그작가는 비판을 피하기 위해 그시들의 향상시키를 구려를 하기 제습니상다", "sec": 2.132, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko006_R.wav", "text": "대부분 학생실이 가자 피 판적인 척주이유로 블로을 잡다는 비판 피하기 위해 블세 현상시킬모두를 가기 시작합니다", "sec": 2.199, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko008_B.wav", "text": "책계 에사는 물건을 빨리 배달해주는 대가로 많은 보수를 받습니다 종조 업무서료 진급 조리를 위한 상품이란 예비 부품의 경우에는 시간 매우 중경니다", "sec": 2.594, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko008_C0.wav", "text": "책대에자는 물건을 빨리 배달해주는 대가로 많은 모스를 봤습니다 종종 업무서료 긴급 소리를 위한 성품이나 예비 고분의 경우에는 시간이 매우 중합니다", "sec": 2.607, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko008_N.wav", "text": "폭그레사는 부분 빨리 배달해 등을 대가로 많은 보스를 받습니다 존소 업무소료 진접 출의를 위한 철소리량 집배 예비부 고내이 오해는 시간매우 중양습다", "sec": 2.563, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko008_R.wav", "text": "특배에서는 의원 빨리 공화대주는 대가로 많은 보스를 받습니다 종종 업부사유 진급 준리를 위한 쓴품이학 예리고품리 경업인는 시선 매우 주세요", "sec": 2.66, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko010_B.wav", "text": "수고이 지품들은 대량 생산된 미사제품들막씀 나지 않을지가도 골도 두으로 정이알 수 있을 것입니다", "sec": 2.612, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko010_C0.wav", "text": "수고이 제품들은 대량 생산된 유사제품들만 품 나지 않을지가도 졸도품으로 정해할 수 있었졌습니다", "sec": 2.635, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko010_N.wav", "text": "수중에 치킨들은 해량 실상된 이사제품들 막습 나있치 않을지가도 졸도 음으로 전해 할 수 있 졌습니다", "sec": 2.544, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko010_R.wav", "text": "수고이 시분들의 대량 생산등 이사 제품들 혁습 가있지 않을 지각고 졸도 부부로 적 할 수 있을 것입니다", "sec": 2.584, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko012_B.wav", "text": "차량는 물의 양에 따라 게직하거나 늦게 될 수 있다", "sec": 1.841, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko012_C0.wav", "text": "차례는 물의 양에 따라 퇴직하거나 묻게 될 수 있다", "sec": 1.775, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko012_N.wav", "text": "사생는 물의 양에 따라 게직하거나 극게 될 수 있다", "sec": 1.848, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko012_R.wav", "text": "성인인  영에따라 게직 하거나 조게 될 수 있다", "sec": 1.788, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko014_B.wav", "text": "디스키들 시가지 법 킨관들이 따은나지 않자 간반에 방범이한 약할이 제속되었다고 전했 습니다", "sec": 2.441, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko014_C0.wav", "text": "디스마트 시가지의 법 지은관들이 따은나지 않자 간반에 광범이한 약찰이 계속되다고 전했습니다", "sec": 2.452, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko014_N.wav", "text": "디스스 시까지 버 스팅관들이 따지나지 않자 반에 방범이한 약할이 제속되었다고 전했 진니다", "sec": 2.433, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko014_R.wav", "text": "디식트 시간씨 더 행각회이 따 지아자 간반에 방범이한 박다는 지속되였다고 전했 습니다", "sec": 2.434, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko016_B.wav", "text": "대부분의 경우 해외 게이어 코스에 등록하면 실제로 고급에서 고등교육의 진학할 가능성을 높일 수 있습니다", "sec": 2.071, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko016_C0.wav", "text": "대부분의 경우 해외 이어쿠스에 등록하면 실제로 고급에서 고등교육게 진학할 가능성을 높일 수 있습니다", "sec": 2.041, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko016_N.wav", "text": "대부분의 경우 현 게이어 코스에 등록하면 실제로 고급에서 고등 교육의 진학할 가능성을 높필 수 있습", "sec": 2.206, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko016_R.wav", "text": "대부분이 경우 해 기어 코스 증록하면 실제로 고급에사 고등 교육에 진학할 가능성을 높일 수 있습니다", "sec": 2.098, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko018_B.wav", "text": "고폭풍 진역 장비를 같춘 경체들이 마다 부 지위트의 최루가 스에 이하연 수감자들의 호으로 몰여놓습니다", "sec": 1.86, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko018_C0.wav", "text": "고 폭풍 진역 장비를 갖춘 경체들이 마동으로 진입해 최루가스 이호여 수감자들의 혼으로 몰여 놓습니다", "sec": 1.815, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko018_N.wav", "text": "곧폭풍 진역장비를 갖춘 경찰들이 마다보이 진입해 최력가 쓰기 오는 수관자들의 통늘도 보다 나습니다", "sec": 1.746, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko018_R.wav", "text": "고북종 지원천객리 낮주 금체들이 마은무 진트의 취우가스 이후엔 수상자들의 풍으로 보나 들갔습니다", "sec": 1.839, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko020_B.wav", "text": "피이핀 정북에 사용된 미국 제국 주의 전쟁기용은 히스핀인 자신들에 의해 지급되었다", "sec": 2.336, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko020_C0.wav", "text": "피이핀 정북에 사용된 미국 제국 주의의 전쟁기용은 피스핀는 자신들에 의해 지급되었다", "sec": 2.524, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko020_N.wav", "text": "피핀 정부에 사용된 미국 제곱 지의 전쟁 기요은 히신는 자신들에 의해 지급되었다", "sec": 2.445, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko020_R.wav", "text": "피집피 전국의 사용해 미국 생츠의 정진이 채한 히스티는 자신들 레인의해 지속 돼였다", "sec": 2.411, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko022_B.wav", "text": "경찰에 따르면 사진지자를 침 차량의 운전자는 성사 고발을 당할 가능성이 났다", "sec": 2.115, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko022_C0.wav", "text": "경찰에 따르면 사진기자를 침 차장의 운전장은 성사 고발을 당할 가능성이 나다", "sec": 2.114, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko022_N.wav", "text": "경찰에 따르면 사진용 지자를 진 차량의 운전장은 형사 고발을 전할 지능성이 맞다", "sec": 2.123, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko022_R.wav", "text": "경찰 인자에는 사진 지자 일 시 차량의 운전사은 소부사 마레생할 진능성이 났다", "sec": 2.054, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko024_B.wav", "text": "현지 당국은 즉 발전수 인근 주민들에게 실뢰 머으며 에어컨을 쓰고 수존물을 마시지말라고 정고하고 있다", "sec": 2.968, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko024_C0.wav", "text": "현지 당국은 그 발전소 인근 주인들에게 실뢰 머으며 에어컨을 끌고 수송물을 마시지 말라고 정고하고 있다", "sec": 2.992, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko024_N.wav", "text": "선지 장국은 그 작전소 인등 지인들에게 신뢰에 머려 에어컨을 쓰고 스물을 맛시지 말라고 정고하고 있다", "sec": 3.055, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko024_R.wav", "text": "현지 정국은 그 발전수 이들 지인들에게 신뢰에 먹느면 대어전을 쓰고 수송물을 마시지말라고 포하고 있다", "sec": 3.243, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko026_B.wav", "text": "이 시점에서 이라프 행적이 정파적인 전쟁기나 폭력이 증가하는 것 보 혼전에 상태를 맞았 수 있다는 데 보장은 없다", "sec": 1.687, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko026_C0.wav", "text": "이 시점에제기 이라크의 행동이 전파적인 전쟁기나 폭력이 증가하는 것 혹은 혼전의 상태를 맞았 수 있다는 데 보장은 없다", "sec": 1.663, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko026_N.wav", "text": "이 시자 배이 이 라교의 행국이 총파격이 견대규합 백력이 된다하 는로 포선 송장의 상처를 밥수 있다는데 고담은 없다", "sec": 1.746, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko026_R.wav", "text": "이시전 대대 기각대 행격이 쇼파격에 금회이나 폭격이 즐가하한 것 뽑보도 삼번에 상겼을 막을수 있다는데 공장이 없다", "sec": 1.669, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko028_B.wav", "text": "동아프리카의 섬지는 아프리카 동부 야원을 따라 인도양에 자리 잡고 있다", "sec": 2.154, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko028_C0.wav", "text": "눈아프리카에 사들은 아프리카 동부 야산을 따라 인도양에 자리 잡고 있다", "sec": 2.124, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko028_N.wav", "text": "모아프리카의 신들은 아프리차 공부 야사 따라 인도양의 자리잡 보다", "sec": 1.989, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_voicefixer/ko028_R.wav", "text": "문마투입자의 소들이 아프리카 경불 자눈을 떠라 임부양이에 자리 잡고 있다", "sec": 2.055, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/en000_B.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUS ON CLASSICAL TEXTS AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.41, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en000_C0.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUSED ON CLASSICAL TEXT AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.325, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en000_N.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUS ON CLASSICAL TEXTS AND IF PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.343, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en000_R.wav", "text": "NATURALISTIC BLOMPERS ALWAYS ON E LATICAL CHECKS AND IPARSICULAR ON THE BOTOM OF WAGEN", "sec": 1.384, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en002_B.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATALAN BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 1.378, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en002_C0.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATALAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 1.389, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en002_N.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATELAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LONGAGE", "sec": 1.454, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en002_R.wav", "text": "HOWEVER MOST FACTS ARE INDICATED ONLY AT CANALAN BECAUSE IT IS ESTABLISHED BY LAW AND SUBVERTS OFICIAL HAAGE", "sec": 1.347, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en004_B.wav", "text": "PREVIOUSLY RINGS THE E O JMI SIMONO REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL WASN'T AUDIBLE FROM HIS SHOP IN HIS GARAGE", "sec": 2.513, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en004_C0.wav", "text": "PREVIOUSLY RING CE O JM SIMONOF REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL WASN'T AUDIBLE FROM HIS SHOP IN HIS GARAGE", "sec": 2.594, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en004_N.wav", "text": "PREVIOUSLY RING CE O JONE SIMON REMARKED THATHE COMPANY STARTED WHEN HIS DOOR BELL WAS IN AUDIBLE SOUN FOR SHOUTS IN HIS GARAGE", "sec": 2.512, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en004_R.wav", "text": "HEIS FOTE BRI IS FEET LO AME SEMNELS REMARKED THE COMPANY DARTED WHEN DOORBELL WAS AUDIBLE FROM HIS SHOP IN HIS GAROGE", "sec": 2.638, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en006_B.wav", "text": "TIS ONE THOUSAND SAMPLES O MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID CONKER ESHRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINNITH BOOK OF WORLD RECORDS", "sec": 2.375, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en006_C0.wav", "text": "HIS ONE THOUSANDTH STAMP WAS THE MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID CONKER ESTRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINIS BOOK OF WORLD RECORDS", "sec": 2.176, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en006_N.wav", "text": "FIS ONE THOUSANDTH STAMP WAS THE MAGNIFICENT GREAT WOUNDS BY SWEDISH KINGS BY DAVID CONKER ETRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINIS BOOK OF WORLD RECORDS", "sec": 2.087, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en006_R.wav", "text": "HI ONE THOUSAND SAMBLES OF MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID PONKER ESTERAL AND TWO THOUSAND WHICH YOU LISTEN IN BOOK OF WORLD RECORDS", "sec": 2.18, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en008_B.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE JAM ITA NINETEEN NINETY FIVE", "sec": 1.681, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en008_C0.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE JAMES ITA NINETEEN NINETY FIVE", "sec": 1.769, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en008_N.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE JN TA NINETEEN NINETY FIVE", "sec": 1.743, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en008_R.wav", "text": "FOR EXAMPLE LEARNING AND SOCIAISATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INNERMAN USE JTHAL NINETEEN NINETY FIVE", "sec": 1.749, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en010_B.wav", "text": "BUSH SPOKESMAN GORDON GONDRO CALLED NORTH COREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 2.378, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en010_C0.wav", "text": "BUSH SPOKESMAN GORDON GONDRO CALLED NORTH KOREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 2.275, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en010_N.wav", "text": "BUSH FOLKSMAN GORDON JONSROW CALLED NORSE BAREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE DE NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 2.394, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en010_R.wav", "text": "BLISH WELMAN GORDE JON RO CALLED MORTPAREAS PLEDGE A MAJOR STEPTERS THE GOAL OF ACHIEVING THE BARVIABLE D NUCLEARIATION OF THE KOREAN PENINSULA", "sec": 2.313, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en012_B.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CAR", "sec": 1.824, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en012_C0.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH IN SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CARS", "sec": 1.894, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en012_N.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE SHOW AS CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CAR", "sec": 1.737, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en012_R.wav", "text": "IN THE SIA TRANSPORT SHOW EVERYONE SHOW CONNECTED WITH AND SUPPORDING A TRANSPORTS OF THE MAON PRIVAT CAUSE", "sec": 1.864, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en014_B.wav", "text": "THOUSANDS OF YEARS AGO A MAN HALD ARISTAR COS THAT THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 2.206, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en014_C0.wav", "text": "THOUSANDS OF YEARS AGO A MAN CALLED ARISTARCUS SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 1.968, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en014_N.wav", "text": "ETOS ANOTE FEW YEARS AGO A MAN PAD ARISTARCOS SAID THAT A SOLISTING LOKED AROUND THE SUN", "sec": 2.032, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en014_R.wav", "text": "WILSON ERO MAN O MISTERSES SAID THAT SOSIS WINTEIN OM", "sec": 1.933, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en016_B.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTU", "sec": 2.157, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en016_C0.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTA", "sec": 2.138, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en016_N.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED NANTA", "sec": 2.089, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en016_R.wav", "text": "THE MA LOK BEER IS OTE ONE NOT A COMLEX HERE BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER E SCOL MAV", "sec": 2.116, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en018_B.wav", "text": "ACCORDING TO THE POLICE THE DRIVER OF THE VEHICLE THAT HIT THE PHOTOGRAPHER IS UNLIKELY TO FACE CRIMINAL CHARGES", "sec": 1.415, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en018_C0.wav", "text": "ACCORDING TO THE POLICE THE DRIVER OF THE VEHICLE THAT HIT THE PHOTOGRAPHER IS UNLIKELY TO FACE CRIMINAL CHARGES", "sec": 1.51, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en018_N.wav", "text": "BORINTO POLICE TO DRIVER OF THE VEHICLES THAT HAT IFTE PARAT IS UNLIKELY TO FACE COMINA CHARG", "sec": 1.453, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en018_R.wav", "text": "RED AT LEAST THE DRIVER AN THE BEN WIT THE HA IO LAA CENAN CHOY", "sec": 1.403, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en020_B.wav", "text": "WATER IS SFILLING OVER THE LEVA IN A SECTION A HUNDRED FEET WIDE", "sec": 1.0, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en020_C0.wav", "text": "WATER IS SPILLING OVER THE LEVE IN A SECTION A HUNDRED FEET WIDE", "sec": 1.027, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en020_N.wav", "text": "THE WATER IS FILLING OVER THE LEVE IN A SECTION O HUNDRED FEET WIDE", "sec": 1.07, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en020_R.wav", "text": "WATER IS FILLING OVERNELETI IN A SECTION A HUNDRED FEET WIDE", "sec": 1.032, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en022_B.wav", "text": "IT HAD BEEN SCHEDULED TO BE KEPT DOWN ON TUESDAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 0.997, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en022_C0.wav", "text": "IT HAD BEEN SCHEDULED TO BE CUT DOWN ON TUESDAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 0.964, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en022_N.wav", "text": "IT HAD BEEN SCHEDULED TO BE TIPPED IN ON TO THE STAGE ORE WAS TAGED AFTER AN EMERGENCY COURT HEALING", "sec": 1.008, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en022_R.wav", "text": "AN HOND OF THE SADL TO BE KEPT ANON TO THE SAFE STAVE AFTER EMERGENCY POR E", "sec": 1.046, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en024_B.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER THE FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.863, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en024_C0.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.99, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en024_N.wav", "text": "NEXT THEM SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FOLLOWING RIDER", "sec": 1.931, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en024_R.wav", "text": "NIS PARTICULAR ENGLISH CATNEL A FATHY FARCE HAT ALLOW TER LETER TO FOLLOW HIS FANB BOL BACKWARDS BY VOLLEAN RIER", "sec": 1.74, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en026_B.wav", "text": "AND MANY CASES EM ROLLING ON A GAPR COURSE ABROAD CON ACTUALLY IMPROVE YOUR CHANCES OF MOVING INTO HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 1.477, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en026_C0.wav", "text": "AND MANY CASES TEM ROLLING ON A GAP YOUR COURSE ABROAD CAN ACTURALLY IMPROVE YOUR CHANCES OF MOVING INTO HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 1.491, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en026_N.wav", "text": "IN MANY CASES THEM ROLLING ON A CAPIRC FORECT ABROAD CANNATURALY INTO THE REAR CHANCES OF MOVING INTO HIGHER EDUCATION BACK IN HER HOME COUNTRY", "sec": 1.456, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en026_R.wav", "text": "IN MANY CASES AROIN CAPER FORSE THE ROCK AND ACT NPODE CHANCES THAT HODING INTO IDICATION BY A ONENAL COUNTRY", "sec": 1.515, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en028_B.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THE SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 2.119, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en028_C0.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THE SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 1.931, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en028_N.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THE SAMPLE SHOWS A DULT PLUMAGE AND NOT A CHICK CAW", "sec": 1.984, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/en028_R.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH TIS IS THE TAIL OF THE YOUNGHENS THE SAMPL SHOS THE DULK PLUMAGE AND NOTCHES DOWN", "sec": 2.082, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_dfn3/ko000_B.wav", "text": "이 흥미로 마을을 산택하는 데 삼십 분을 투자할만 합니다", "sec": 1.675, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko000_C0.wav", "text": "이 승미로 마을을 산택하는 데 삼십 분을 투자할만 합니다", "sec": 1.728, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko000_N.wav", "text": "이 승미로 마을을 산택 하는데 십 분을 투자일만 합니다", "sec": 1.704, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko000_R.wav", "text": "이 미은 마로 찬재지는데 성십물을 투사이만 아니다", "sec": 1.662, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko002_B.wav", "text": "바다 학원은 바다 팔지 하으며 롯 샌프한 첫 강하기에 주로 서식한다", "sec": 1.278, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko002_C0.wav", "text": "과다 학원은 바다 사이지 않으며 롯 캠프턴 직적 강하기에 주로 서식한다", "sec": 1.23, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko002_N.wav", "text": "마사 학원은 가다 살지 않느며 무몇 캠프한 도 광업기 치도 서집한다", "sec": 1.235, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko002_R.wav", "text": "아마한 법은 말아 살이 아으면 머 필리먼 접 방법기 주소 서집한다", "sec": 1.228, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko004_B.wav", "text": "이제 과학자페이터가 거대한 규모의 탄소 경들는 지난 이백 만 년 동안 인류의 지나를 도왔던 남정격인 상페에서 핵물권을 보안했음을 보여 줍니다", "sec": 2.125, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko004_C0.wav", "text": "이세 과학자 데이터가 거대한 규모의 탄소 경제는 지난 이백 만 년 동안 인주의 지나를 더았던 안정적인 상태에서 핵물권을 보안했음을 보여 줍니다", "sec": 1.897, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko004_N.wav", "text": "백 과학타페이터가 법한 규모의 수 경제는 이날 이백 만 년 동안 인류의 비날를 도왔던 남정격인 상페에서 핵물권을 고안할 뼈져 보여됩니다", "sec": 2.189, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko004_R.wav", "text": "이제 아카페이가 법양 기에 현수분들는 기간 주입 학센프건 류의 비난를 더와 발명적인 상태외가 핵름차을 몰아 활생을 올려 줍니다", "sec": 2.038, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko006_B.wav", "text": "대부분 학생들이 가장 비판적인 청조님므로 블로을 작과는 비판을 피하기 위해 그식기를 향상시키려고 노력하기 시작합니다", "sec": 2.071, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko006_C0.wav", "text": "대부분 학생들이 가장 비판적인 청중님므로 블로을 작가는 비판을 피하기 위해 그식기를 향상시키려고 노력하기 시작합니다", "sec": 2.185, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko006_N.wav", "text": "대부분 학생들이 가장 비판적인 청준님로 블로크작가는 비판을 피하기 위해 불세기를 형상시키에고 노력하기 시작습니다", "sec": 2.088, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko006_R.wav", "text": "대부은 하시들이 가자 비판적 수주로 물론을 사 달리는 비반 회아해 벌세의 현향사실 연법들을 나기 속한다", "sec": 2.098, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko008_B.wav", "text": "택배에사는 물건을 빨리 배달해주는 대가로 많은 보스를 마습니다 종종 업무서료 긴급 수리를 위한 성품기나 예비 부품의 경우에는 시간이 매우 중요합니다", "sec": 2.486, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko008_C0.wav", "text": "택배에사는 물건을 빨리 배달해 주는 대가로 많은 보수를 받습니다 종종 업무서료 긴급 수리를 위한 상품이나 예비 부품의 경우에는 시간이 매우 중요합니다", "sec": 2.585, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko008_N.wav", "text": "특배 매사는 물건을 빨리 배달해주는 대가로 하는 고스를 받습니다 농성 업무서료 인급 조의를 위한 쓴소이나 예비 부부맥 경호에는 시간이 매우 중요하는다", "sec": 2.51, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko008_R.wav", "text": "여에은 물건을 빨고이 가어 해 주는 데가요 많한 버스를같습니라 중종 업부사유 지습 주를 예 쓴 품이나 예의 모습이 여호실은 시간매어 으는죠", "sec": 2.658, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko010_B.wav", "text": "수고이 재품들은 대량 생산된 유사제품들만 큼 나지 않을지라도 불동품으로 정해할 수 있을 것입니다", "sec": 2.402, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko010_C0.wav", "text": "또고이 재품들은 대량 생산된 유사제품들만큼 나지 않을지라도 골통품으로 정해할 수 있을 것입니다", "sec": 2.572, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko010_N.wav", "text": "수국이 제품들은 대량 심산된 유사제품들만큼 나지 않을지라도 불통품으로 정해할 수 있수 졌습니다", "sec": 2.622, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko010_R.wav", "text": "시공이시느면 대양 승산대인 유사실품들 방승당연 치안을지자도록 불동 무로 적 알 수 있을 거오니다", "sec": 2.601, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko012_B.wav", "text": "사지는 물의 양에 따라 돼직 하거나 물게 될 수 있다", "sec": 1.731, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko012_C0.wav", "text": "카지는 물의 양에 따라 퇴직하거나 물게 될 수 있다", "sec": 1.779, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko012_N.wav", "text": "사지는 물에 양에 따라 퇴직하거나 물게 될 수 있다", "sec": 1.743, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko012_R.wav", "text": "하나지는 물리의 영 따라 퇴직하거나 물게 될 수 있다", "sec": 1.688, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko014_B.wav", "text": "비객들 시가지 법 행관들이 따은하지 않자 간반에 광범이한 약할이 계속되었다고 전해습니다", "sec": 2.468, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko014_C0.wav", "text": "비수객들 시가지 법 집은관들이 따은나지 않자 간반에 광범이한 약찰이 계속되었다고 전했습니다", "sec": 2.32, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko014_N.wav", "text": "이수객세 시가지 법 지은관들이 따은하지 않자 안반에 방범이한 약찰리 제속되었다고 전언했습니다", "sec": 2.417, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko014_R.wav", "text": "이  십프 시간스에 법 스백럽 레이 나트람세안 사 단만를 강거로 위한 자애는지 속뼈였다고 전했습니다", "sec": 2.48, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko016_B.wav", "text": "대부분의 경우 해외 기어 코스에 등록하면 실제로 고국에서 고등교육의 진학할 가능성을 높일 수 있습니다", "sec": 2.037, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko016_C0.wav", "text": "대부분의 경우 해외 게이어쿠스에 등록하면 실제로 고급에서 고등교육게 진학할 가능성을 높일 수 있습니다", "sec": 2.061, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko016_N.wav", "text": "대부분의 경우 해외 게기어 코스에 등록하면 실제로 고급에서 고수육게 진각할 가능성을 높필 수 있습다", "sec": 2.092, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko016_R.wav", "text": "대응분의 경우 해외 계기호스에 근성하면 실제로 고급에사 고든 교육 게 시약할 가능성서이 미수 있다", "sec": 2.093, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko018_B.wav", "text": "보폭풍 진압 장비를 갖춘 경찰들이 마닥으로 진입해 최루가스를 기용하여 수감자들을 혼으로 몰 나습니다", "sec": 1.784, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko018_C0.wav", "text": "고폭풍 진압 장비를 갖춘 경찰들이 마닥으로 진입해 최루가스를 이용하여 수감자들을 코으로 몰어나습니다", "sec": 1.916, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko018_N.wav", "text": "동 진압 장기를 갖춘 경찰들이 마닥으로 진입해 최력파스기 오여 수간자들을 본으로 묘어 나왔습니다", "sec": 1.804, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko018_R.wav", "text": "원폭 종 지원층 필가주 교제들이 많약으로 진해 최종가스의 용 수방내들 포하 원라가갔습니다", "sec": 1.759, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko020_B.wav", "text": "필리핀 정북에 사용된 미국 제국 주의 전쟁 비용은 펠리핀인 자신들에 의해 지급되다", "sec": 2.413, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko020_C0.wav", "text": "필리핀 정북에 사용된 미국 제국 주의 전쟁 비용은 필리핀인 자신들에 의해 지급되었다", "sec": 2.345, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko020_N.wav", "text": "필리핀 정북에 사용된 미국 재국 지의 전쟁 피용은 스핀는 자신들에 의해 지급되서다", "sec": 2.346, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko020_R.wav", "text": "피리신 전국에사전해 미모지 줄 수지 용한 히 수임 자신들에 의해 지급되였다", "sec": 2.289, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko022_B.wav", "text": "경찰에 따르면 사진기자를 진 차장의 운전자는 형사 고발을 당할 가능성이 났다", "sec": 2.21, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko022_C0.wav", "text": "경찰에 따르면 사진기자를 진 차량의 운전자는 형사 고발을 당할 가능성이 났다", "sec": 2.054, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko022_N.wav", "text": "경찰에 따르면 사진기자를 진 사장의 운전자는 성사 고발을 당할 가능성이 났다", "sec": 2.191, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko022_R.wav", "text": "전사일사으면 사진투 자일신 사장이용 전자는 사안을 부성할 가성이 났다", "sec": 2.164, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko024_B.wav", "text": "현지 당국은 그 발전소 인근 주민들에게 신뢰 머물며 에어컨을 끌고 수동물을 맛시지 말라고 경고하고 있다", "sec": 2.781, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko024_C0.wav", "text": "선지 당국은 그 발전소 인근 주민들에게 신뢰 머며 에어컨을 쓰고 수동물을 맛시지 말라고 경고하고 있", "sec": 2.789, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko024_N.wav", "text": "현지 당국은 그 발전소 인금 주민들에게 실내 머으며 에어스컨을 끌고 수동물을 맛시지 말라고 정고하고 있다", "sec": 2.937, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko024_R.wav", "text": "선지 조석은 그 안전수 이들 지인들에게 신뢰에 머물명 에어산을 들고 수송물을 맛쓰리 말라고  보하고 있다", "sec": 3.002, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko026_B.wav", "text": "이 시점에서 이라크의 행력이 도파적인 전쟁이나 폭력이 증가하는 것 보 혼돈에 상태를 맞을 수 있었는데 고장은 없다", "sec": 1.664, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko026_C0.wav", "text": "이 시점에서 이라크 행동이 중파적인 전쟁이나 폭력이 증가하는 것 보구 손돈을 상태를 막을 수 있다는 데 보장은 없다", "sec": 1.661, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko026_N.wav", "text": "이 시점에서 일 라프의 홍송의 군파격인 견쟁근학 능력이 증가하는 거 포쇄 혼텔의 상찰를 맛서수 있다는데 대감은 없다", "sec": 1.625, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko026_R.wav", "text": "이 시사를 내일 이각의 능성이 도발적인 금직이나 흡보에이 근가한 고 보 농분권에 상산을 막머지 다을 데 보발아 높다", "sec": 1.688, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko028_B.wav", "text": "동아프리카에 사들은 아프리카 동부 야원을 따라 인도양에 자리 잡고 있다", "sec": 1.945, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko028_C0.wav", "text": "동아프리카에 섬들은 아프리카 동부 야원을 따라 인도양의 자리 잡고 있다", "sec": 2.029, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko028_N.wav", "text": "몸아프리카였신들은 아프리카 공부 전원을 따라 임부양의 자리 잡고 다", "sec": 2.024, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_dfn3/ko028_R.wav", "text": "모원도 입시사의 싱들은 아으리 사 공부 전원을 가라 일부 양에 지달리 잡고 있다", "sec": 1.959, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/en000_B.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUSED ON CLASSICAL TEXTS AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.333, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en000_C0.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUSED ON CLASSICAL TEXT AND IN PARTICULAR ON THE BIBLE AND LATIN", "sec": 1.281, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en000_N.wav", "text": "NATURALISTS AND PHILOSOPHERS FOCUSD ON CLASSICAL TEXTS AND DIFFERENT SICTILA ON THE BIBLE AND LATIN", "sec": 1.298, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en000_R.wav", "text": "NATURALIST A PHILOSOPHER A ALWIS ON LASTICAL CECS AND IN PARTICULAR ON AVIACA LATN", "sec": 1.353, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en002_B.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATALAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 1.371, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en002_C0.wav", "text": "HOWEVER MOST SIGNS ARE INDICATED ONLY IN CATALAND BECAUSE IT IS ESTABLISHED BY LAW AS THE FIRST OFFICIAL LANGUAGE", "sec": 1.331, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en002_N.wav", "text": "ERHONE HOWEVER MOST SIGNS ARE INDICATED ONLY IN CANALAN BECAUSE IT IS ESTABLISHED BY LAW AS TE ARISTODICIAL MOTIVE", "sec": 1.294, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en002_R.wav", "text": "HOWEVER MOST BITS ARE INDICATED ONLY IN CILAND BECAUSE IT IS ESTABLISHED BY LAW IS THE FIRST OFFICIAL LANGUAGE", "sec": 1.332, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en004_B.wav", "text": "PREVIOUSLY RING T E O JMI SIMONO REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL WASN'T AUDIBLE FROM HIS SHOP IN HIS GARAGE", "sec": 2.801, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en004_C0.wav", "text": "PREVIOUSLY RING C E O JM SIMONO REMARKED THE COMPANY STARTED WHEN HIS DOOR BELL WASN'T AUDIBLE FROM HIS SHOP IN ITS GARAGE", "sec": 2.683, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en004_N.wav", "text": "O PREVIOUSLY RING C E ON JAMIE SIMON  ORMARTN THE COMPANY STARTED WHEN HIS DOOR BELL WAS IN AUDIBLE SONFO SHOUTS AN IS GARAD S SO", "sec": 2.855, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en004_R.wav", "text": "PREVIOUSLY RA C  J SUNO REMARKED THE COMPANY SERVAT WHEN THE SQUIRROWS OL FROM HI SHOP IN HIS GARAGE", "sec": 5.058, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en006_B.wav", "text": "HIS ONE THOUSANDTH STAMPLES THE MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID CONKER ESTRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINNIT BOOK OF WORLD RECORD", "sec": 4.252, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en006_C0.wav", "text": "HIS ONE THOUSANDTH STAMP WAS THE MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID CONKER ESTRAL AND TWO THOUSAND WHICH IS LISTED IN THE GINNIS BOOK OF WORLD RECORDS", "sec": 4.303, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en006_N.wav", "text": "HIS ONE THOUSANDTH STAMP WAS A MAGNIFICENT GREAT PUNS BY SWEDISH KINGS BY DAVID CLONKER ESTRAER AND TWO THOUSAND WHICH IS LISTED IN THE GINISAK BOOK OF WORLD RECORDS", "sec": 4.119, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en006_R.wav", "text": "HIS ONE THOUSAND STAMDS THE MAGNIFICENT GREAT DEEDS BY SWEDISH KINGS BY DAVID POCKER ESTRAL AND TWO THOUSAND WHICH IS LISTEND IN THE GINI BOOK OF WORLD RECORDS", "sec": 4.263, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en008_B.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE JAM ITA NINETEEN NINETY FIVE", "sec": 3.341, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en008_C0.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNET USE JAMES TA NINETEEN NINETY FIVE", "sec": 3.636, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en008_N.wav", "text": "FOR EXAMPLE LEARNING AND SOCIALIZATION ARE SUGGESTED AS IMPORTANT MOTIVATIONS FOR INTERNATUSE SHANG DALT NINETEEN NINETY FIVE", "sec": 3.824, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en008_R.wav", "text": "FOR EXAMPLE LEARNING AND SOCIAL DICTION ARE SUGGESTED AS IMPORTANT AND MORATIONS FOR INEMANTES CHANGE IN THOUGHT NINETEEN NINETY FIVE", "sec": 3.806, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en010_B.wav", "text": "BUSH SPOKESMAN GORDON GONDRO CALLED NORTH COREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE B NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 4.765, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en010_C0.wav", "text": "BUSH SPOKESMAN GORDON GONDRO CALLED NORTH COREA'S PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLE D NUCLEARIZATION OF THE KOREAN PENINSULA", "sec": 4.785, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en010_N.wav", "text": "BUSH SPOKESMAN GORDON JONSRO CALLED NORTH PAREAS PLEDGE A MAJOR STEP TOWARDS THE GOAL OF ACHIEVING THE VERIFIABLEAD DUE NUCLEARIZATION OF THE KOREAN PENINSULA OFORITEERY", "sec": 4.535, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en010_R.wav", "text": "BUSH BOLSMAN HORDAN JOHN RO CALLED MORTHURIS PLEDGE AND MAJOR SETFORS THE BOAL OF ACHIEVING THE VERIFIABLE D NUCLEAZATION OF THE KOREAN PENINSULA", "sec": 4.448, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en012_B.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH IN SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CARS", "sec": 3.795, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en012_C0.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE IS SHOW CONNECTED WITH IN SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CARS", "sec": 3.585, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en012_N.wav", "text": "IN THIS DYNAMIC TRANSPORT SHUTTLE EVERYONE AS SHOW WAS CONNECTED WITH AND SUPPORTING A TRANSPORT SYSTEM BASED ON PRIVATE CAR OCCUPIE", "sec": 3.88, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en012_R.wav", "text": "IN THIS DIAMIC TRANSPORT SHATTL EVERY ONE SHOW CONNECTED WITH AND SUBORDINATANPOR SISTEM BASED ON MIVE CAS", "sec": 3.32, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en014_B.wav", "text": "THOUSANDS OF YEARS AGO A MAN CALLED ARISTAR CHUS SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 2.038, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en014_C0.wav", "text": "THOUSANDS OF YEARS AGO A MAN CALLED ARISTARCUS SAID THAT THE SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 1.88, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en014_N.wav", "text": "THOUSAND  YEARS AGO AAN HOLD A RISDARSO EVERITI SAD THAT THE SOLOF SUTN MOVED AROUND SOLEN", "sec": 1.861, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en014_R.wav", "text": "THOUSANDS OF YEARS AGO A MAN O POLE ARISTARCAS SAID THAT TA SOLAR SYSTEM MOVED AROUND THE SUN", "sec": 1.897, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en016_B.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTA", "sec": 1.898, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en016_C0.wav", "text": "THE MAIN LOCAL BEER IS NUMBER ONE IT IS NOT A COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS CALLED MANTA", "sec": 1.931, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en016_N.wav", "text": "THE MAIN LOKOF BEER IS NUMBER ONE IT IS NOT TE COMPLEX BEER BUT PLEASANT AND REFRESHING THE OTHER LOCAL BEER IS FULLOF MANTAN", "sec": 1.896, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en016_R.wav", "text": "THE MAIN LOT BEAR IS NUMBER WONE IT IS NOT A COMPLEX YEAR BUT PLEASANT AND REFRESHING THE OTHER LITTLE BEAR IS CALLD MANTI", "sec": 1.896, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en018_B.wav", "text": "ACCORDING TO TH POLICE THE DRIVER OF THE VEHICLE THAT HIT THE PHOTOGRAPHER IS UNLIKELY TO FACE CRIMERAL CHARGES", "sec": 1.435, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en018_C0.wav", "text": "ACCORDING TO POLICE THE DRIVER OF THE VEHICLE THAT HIT THE PHOTOGRAPHER IS UNLIKELY TO FACE CRIMINAL CHARGES", "sec": 1.388, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en018_N.wav", "text": "ACCORDING TO H POLICE THE DRIVER OF THE VEI WAS AT HRAT OF TE PAR HIS UNLIKE A FACE CON TRIEFA", "sec": 1.382, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en018_R.wav", "text": "TTHE BRAINS OF PLISE THE DRIVER AN E BEIN WITH THE HEAD OF A TOER IS UNLIKEY TO FACE FI CHARLI", "sec": 1.493, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en020_B.wav", "text": "WATER IS SFILLING OVER THE LEVE IN A SECTION A HUNDRED FEET WIDE", "sec": 0.984, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en020_C0.wav", "text": "WATER IS SPILLING OVER THE LEVE IN A SECTION A HUNDRED FEET WIDE", "sec": 0.985, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en020_N.wav", "text": "WATER IS SPILLING OVER THE LEVE IN A SECTION A HUNDRED FEET WIDE", "sec": 0.983, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en020_R.wav", "text": "WATER IS SPILLING OVER THE LEDI IND A SECTION HUNDRED FEET WIDE", "sec": 1.004, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en022_B.wav", "text": "IT HEAD BEEN SCHEDULED TO BE KEPT DOWN ON TUESDAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 0.987, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en022_C0.wav", "text": "IT HAD BEEN SCHEDULED TO BE KET DOWN ON TUESDAY BUT WAS SAVED AFTER AN EMERGENCY COURT HEALING", "sec": 0.994, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en022_N.wav", "text": "THE HEAD OF SCHEDULE TO BE KEPT ON OUN TO THE STABLE WISH SAVES AFTERAN IN LONDONSE COURT HEALING", "sec": 0.959, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en022_R.wav", "text": "A HAD ENCETLED TO BE KEPT AONTO THE SAOTHE STATES AFTER INMERGENCY QRARELING", "sec": 0.971, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en024_B.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.86, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en024_C0.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.768, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en024_N.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES THAT HAVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL OFF THE SADDLE IF PULLED BACKWARDS BY A FALLING RIDER", "sec": 1.742, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en024_R.wav", "text": "NEXT SOME SADDLES PARTICULARLY ENGLISH SADDLES  AVE SAFETY BARS THAT ALLOW A STIRRUP LEATHER TO FALL A SADLEOF BULL VAGRANTS BY A FALLING RIER", "sec": 1.761, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en026_B.wav", "text": "AND MANY CASES AM ROLLING ON A GAPYOUR COURSE ABROAD CAN ACTUALLY IMPROVE YOUR CHANCES OF MOVING INTO HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 1.467, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en026_C0.wav", "text": "AND MANY CASES EMROLLING ON A GAPYOUR COURSE ABROAD CAN ACTURALLY IMPROVE YOUR CHANCES OF MOVING INTO HIGHER EDUCATION BACK IN YOUR HOME COUNTRY", "sec": 1.425, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en026_N.wav", "text": "AND MANY CASES A ROLLING ON A CATHERIC FORCE ABROAD CONNACTUALLY IMPROVE YOUR CHANCES OF MOVING AS A HIGHER EDUCATION BACK YON ER HOME COUNTRYMEN", "sec": 1.467, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en026_R.wav", "text": "IN MANY CASES OFMOII AFTER  CORSE THE BROAD CANNATIOD AND QUICKER CHANCES THAT WI ES A HIGHER EDUCATION BACK IN HER OWWN COUNTRY", "sec": 1.472, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en028_B.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THES SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 1.92, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en028_C0.wav", "text": "THE RESEARCHERS SUGGESTED THAT EVEN THOUGH THIS IS THE TAIL OF A YOUNG DINOSAUR THE SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICK'S DOWN", "sec": 1.95, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en028_N.wav", "text": "THE RESEARCHERS SUGGESTED I THAT EVEN THOUGH THIS IS THE TALE OF A YOUNG DINOSAUR THIS SAMPLE SHOWS ADULT PLUMAGE AND NOT A CHICKS OW", "sec": 1.919, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/en028_R.wav", "text": "THE RESEARCHER SUGGESTED THAT EVEN THOUGH THIS IS THE FEAL OF THE OS THE SEAL SOS HE DULL PLUMAGE AND NOT JUST NOW", "sec": 1.861, "model": "facebook/wav2vec2-large-960h-lv60-self"}
+{"key": "enh_re_denoise/ko000_B.wav", "text": "이 흥미로 마을을 선택하는 데 삼십 분을 투자할만 합니다", "sec": 1.703, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko000_C0.wav", "text": "이 승미로 마을을 산택하는 데 삼십 분을 투자할만 합니다", "sec": 1.601, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko000_N.wav", "text": "스 이 숨미로 마을을 산택 하운데 삼십 분을 투자일만 합니다", "sec": 1.644, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko000_R.wav", "text": "이 이미은 마을 사시갔은데 선식세을 크사에만 합니다", "sec": 1.641, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko002_B.wav", "text": "바다 학원은 가다 팔지하으며 롯캠프한 속 광하기에 주로 서집한다", "sec": 1.209, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko002_C0.wav", "text": "바다 학원은 바다 사지 않으며 료 캠프턴 입접 강하기에 주로 서식한다", "sec": 1.284, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko002_N.wav", "text": "과다 학원은 과다 살지 않으며 오려 한프판도 체적 방어기에 주도 서식한다", "sec": 1.279, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko002_R.wav", "text": "아한무는 강하를 살지 아으며 무 홍급만 적 감하 계 기로 서인한가요", "sec": 1.335, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko004_B.wav", "text": "이데 과학자 페이터가 거등 규모의 탄소 경들는 지난 이백 만 년 동안 인류의 비나를 도왔던 안정격인 상태에서 핵물권을 보안했다을 보여 줍니다", "sec": 2.019, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko004_C0.wav", "text": "이세 과학자 대이터가 거대한 규모의 탄소 경제는 지난 이백 만 년 동안 인주의 지나를 더았던 안정적인 상태에서 생물권을 보안했음을 보여 줍니다", "sec": 1.978, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko004_N.wav", "text": "이세 파악크 페이터가 거장 시고의 최소 경제는 지난 이백 만년 속안 진주의 지나를 놓았던 안정적인 상태에서 생물권을 곤안할때로 보여 됩니다", "sec": 1.902, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko004_R.wav", "text": "이제 박아페가 검상 리나이 실석강 내는 지난 육일 년을 동안 이유일 이네를 막아고 남문답격 상태가 생글만을 몰란이들로 올려이다", "sec": 1.885, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko006_B.wav", "text": "대부분 학생들이 가장 비판적인 청중님므로 블로을 단과는 비판을 피하기 위해 그세기를 향상시키려고 노력하기 시작합니다", "sec": 2.163, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko006_C0.wav", "text": "대부분 학생들이 가장 비판적인 청중임므로 블로을 작가는 비판을 피하기 위해 그식기를 향상시키려고 노력하기 시작합니다", "sec": 2.017, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko006_N.wav", "text": "대부분 학생들이 가장 비판저인 청준님로 블로을작하는 비판의 피하기 위해 그시들이 향상시키에서 묘하기 시작합니다다", "sec": 2.105, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko006_R.wav", "text": "대부 하세즈 가장 이 판져 수수으로 물론문사들은 민간을 의 그시의 현사실실에고하는 시작산다", "sec": 2.036, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko008_B.wav", "text": "택배에사는 물건을 빨리 배달해 주는 대가로 많은 보수를 받습니다 종종 업무서료 긴급 수리를 위한 산품이나 예비 부품의 경우에는 시간이 매우 중요합니다", "sec": 2.62, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko008_C0.wav", "text": "택배에사는 물건을 빨리 배달해 주는 대가로 많은 보수를 받습니다 종종 업무서료 긴급 수리를 위한 상품이나 예비 부품의 경우에는 시간이 매우 중요합니다", "sec": 2.533, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko008_N.wav", "text": "북에사는 물건을 빨리 배달해주는 대가로 관은 보치를 봤습니다 동중 법무서료 긴급 수리를 리한 산습소리나 예비국 부의 경우에는 시간이 매우 중년이다", "sec": 2.601, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko008_R.wav", "text": "특배에서는 물론 빨리 깨 있는 데가로 많은 버스라스니가 중종 업부서요 기급주리 쓴분이나 예의 리 오리는 시장매우 주이다", "sec": 2.465, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko010_B.wav", "text": "수고이 재품들은 대량 생산된 유사 제품들만큼 나지 않을지라도 골동품으로 정해할 수 있을 것입니다", "sec": 2.54, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko010_C0.wav", "text": "수고이 재품들은 대량 생산된 유사제품들만큼 나지 않을지라도 골동품으로 정해할 수 있을 것입니다", "sec": 2.428, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko010_N.wav", "text": "라스수국기 집품들은 대량 심산된 유사제품들 만씀 말지 않을지라도 불토품으로 정해할 수 있을 것 정기자 영 을  습다", "sec": 2.731, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko010_R.wav", "text": "수국기 시들의 박명 생산된인 유장실진들과 습다 양시 아는지자리로 골동로석 알 수 있을 없습니다", "sec": 2.394, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko012_B.wav", "text": "하지는 물의 양에 따라 퇴직하거나 물게 될 수 있다", "sec": 1.708, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko012_C0.wav", "text": "카지는 물의 양에 따라 퇴직하거나 물게 될 수 있다", "sec": 1.732, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko012_N.wav", "text": "차해는 물의 양에 따라 퇴직하거나 들게 될 수 있 문이 합다", "sec": 1.66, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko012_R.wav", "text": "사회는는 무리일 영에 따라 게직 하서나 금길 할 수 이다", "sec": 1.76, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko014_B.wav", "text": "귀주했들 시가지 법행관들이 따타나지 않자 간밤에 광범이한 약할이 계속되었다고 전했습니다", "sec": 2.372, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko014_C0.wav", "text": "비스객들 시가 법 집은관들이 따타나지 않자 간반에 광범이한 약찰이 계속돼었다고 전했 습니다", "sec": 2.421, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko014_N.wav", "text": "이켰실 시가  집생관객이 따지 나지 않자간반에 광범이한 약할이 계속되였다고 전했습니했다", "sec": 2.387, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko014_R.wav", "text": "이드 시장실인 법생는 레일라차생아사 가화로 강으로 향린나아 기속 때 나오진다", "sec": 2.395, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko016_B.wav", "text": "대부분의 경우 해외 이어 코스에 등록하면 실제로 고급에서 고등교육의 진학할 가능성을 높일 수 있습니다", "sec": 2.008, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko016_C0.wav", "text": "대부분의 경우 해외 게이어 쿠스에 등록하면 실제로 고국에서 고등교육에 진학할 가능성을 높일 수 있습니다", "sec": 1.994, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko016_N.wav", "text": "대부분의 경우 해외 계어 코씨에 등록하면 실제로 고속에서 고등교육게 진각할 가능성을 그칠 수 있습니승다", "sec": 2.039, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko016_R.wav", "text": "대부분의 여론 해외 기 호스에 진속하면 실제로 공기 있어 모는 유 메시을 가수 무이십시다", "sec": 2.065, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko018_B.wav", "text": "고종 진압 장비를 갖춘 경찰들이 마닥으로 진입해 최루카스를 기용하여 수감자들을 코으로 몰어 나습니다", "sec": 1.775, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko018_C0.wav", "text": "고폭풍 진압 장비를 갖춘 경찰들이 마닥으로 진입해 최루가스를 이용하여 수감자들을 코으로 몰어나습니다", "sec": 2.013, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko018_N.wav", "text": "종 진역 장기를 갖춘 경체들이 마아물 지해 최력사들기하여 수감자들의 선으로 몰여 놓습니다", "sec": 1.766, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko018_R.wav", "text": "고 지원전 일이 낮주 증체들이 마을 명치진회 최운가스에 우면 수상자들를 풍을 올아 들았습니다", "sec": 1.775, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko020_B.wav", "text": "필리핀 정북에 사용된 미국 제국 주의 전쟁 비용은 펠리핀인 자신들에 의해 지급되였다", "sec": 2.233, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko020_C0.wav", "text": "필리핀 정북에 사용된 미국 제국 주의 전쟁 비용은 필리핀인 자신들에 의해 지급되다", "sec": 2.358, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko020_N.wav", "text": "필리핀 정북에 사용된 미국 제국 주의 전쟁 피용은 펠리핀인 자신들에 의해 지급되였다", "sec": 2.25, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko020_R.wav", "text": "피리핀 선국에 사용해 미국 세 주 저진 용을 펠리키는 자신들에 의해 지속 되이다", "sec": 2.425, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko022_B.wav", "text": "경찰에 따르면 사진 기사를 진 차장의 운전자는 형사 고발을 강할 가능성이 났다", "sec": 1.994, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko022_C0.wav", "text": "경찰에 따르면 사진기자를 진 차장의 운전자는 형사 고발을 당할 가능성이 났다", "sec": 2.08, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko022_N.wav", "text": "경찰에 따르면 사진투자를 진차장의 운전자는 성사 고발을 지할 자호성이 났 다", "sec": 2.097, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko022_R.wav", "text": "전세 계자리면 사진투자일신 차생에의 인전자는 소사 가발을 구할 수성이 나다", "sec": 2.017, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko024_B.wav", "text": "현지 당국은 그 발전소 인근 주민들에게 신뢰 머물며 에어컨을 끌고 수동물을 마시지말라고 경고하고 있다", "sec": 2.78, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko024_C0.wav", "text": "현지 당국은 그 발전소 인근 주민들에게 실뢰 머물며 에어컨을 끌고 수동물을 맛시지 말라고 경고하고 있다", "sec": 2.837, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko024_N.wav", "text": "선시 단국은 그 발전소 인준 주민들에게 신뢰 머는 에어컨을 쓰고 슬존물을 맛시지말라고 정고하고 있 엄으  말했다", "sec": 2.788, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko024_R.wav", "text": "현지 조국은 쓴 이전수 있는 지인들에대 신뢰에 머며 애양산산 들고 수물을 마씀말라고 권고하고 있다", "sec": 2.92, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko026_B.wav", "text": "이 시점에서 이라크의 행적이 도파적인 전쟁이나 폭력이 증가하는 것 포콘 혼단을 상폐를 맞을 수 있다는데 고장은 없다", "sec": 1.575, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko026_C0.wav", "text": "미 시점에서 이라크 행적이 도파적인 전쟁이나 국력이 증가하는 것 포구 혼텔을 상태을 막을 수 있다는 데 보장은 없다", "sec": 1.63, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko026_N.wav", "text": "짜리지 시점에서 이라수의 상승이 총사적인 전세으합 생력이 증가하는 것 숙인 성서를 상찰를 나서 수 있다는 데 부감은 없다", "sec": 1.603, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko026_R.wav", "text": "이 시절 내 유력의 공무이 좀파인 은백이나 호에 음반하던 고 순분에 하 사를 망머진가는 데 오알로 졌다", "sec": 1.619, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko028_B.wav", "text": "동아프리카에 섬들은 아프리카 동부 전원을 따라 인도양의 자리 잡고 있다", "sec": 2.045, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko028_C0.wav", "text": "동아프리카에 섬들은 아프리카 동부 여원을 따라 인도양의 자리 잡고 있다", "sec": 1.995, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko028_N.wav", "text": "공아프리카일 섬들은 아프리카 공부 야산을 따라 임부 양이 자리 잡고 있다", "sec": 1.936, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_re_denoise/ko028_R.wav", "text": "문남도 시사 이신들 아프리찾 공부이 않으는가라 인부양이 사리 고있다", "sec": 2.034, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko000_C0.wav", "text": "이 승미로 마을을 산택하는 데 삼십 분을 투자할만 합니다", "sec": 1.61, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko000_N.wav", "text": "이 숨미로 마을을 선택하는데 삼십 분을 투자일만 합니자 다", "sec": 1.627, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko000_R.wav", "text": "이 미 마을 산진가진데 성식세을 찾사에만 합니다", "sec": 1.664, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko002_B.wav", "text": "사자 학원은 바다 살지 않으며 롯캠프턴 일쪽 방어기에 주로 서식한다", "sec": 1.228, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko002_C0.wav", "text": "바다 학원은 바다 살지 않으며 롯 캠프한 직접 광하기에 주로 서식한다", "sec": 1.209, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko002_N.wav", "text": "과자 하원 답자 살지 않으며도홍수한 수족 사어기에 조서 서한다", "sec": 1.244, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko002_R.wav", "text": "바사무는 반람 살이 하려며 무 생급한 조 당국에 로서서상하다", "sec": 1.234, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko004_B.wav", "text": "이제 과학자세이터가 거자한 규모의 탄소 경제는 지난 이백 만년 동안 진주의 지나를 놓았던 안정적인 상태에서 생물권을 본안했음을 보여 줍니다", "sec": 1.852, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko004_C0.wav", "text": "이세 과학자 데이터가 거대한 규모의 탄소 경제는 지난 이백 만 년 동안 인주의 지나를 도았던 안정적인 상태에서 생물권을 보안했음을 보여 줍니다", "sec": 1.968, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko004_N.wav", "text": "이제 과학자 페이터가 거자한규모의 최소 경들은 지난 이만든 중은 실 지나해 놓았던 안성살인 상태에서 택물권을 곤안해때도 보여 줍니다", "sec": 1.918, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko004_R.wav", "text": "이제 아카페기가 거한말이 실 소년때는 지난 육일 년센 동안 이를 이단을 들아서 난전들이 상세에거 생각만을 몰아메는걸 보려니요", "sec": 2.011, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko006_B.wav", "text": "대부분 학생들이 가장 비판적인 청조님으로 블로을 작자는 비판을 피하기 위해 그책기를 향상시키려고 노력하기 시작한다", "sec": 2.142, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko006_C0.wav", "text": "대부분 학생들이 가장 비판적인 청중임므로 블로을 작가는 비판을 피하기 위해 그식기를 향상시키려고 노력하기 시작합니다", "sec": 2.012, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko006_N.wav", "text": "대부분 학생들이 가장 비판적인 충수님으로 블로을작하는 비판의 피하기 위해 관시들이 현천시기여다다기 십다", "sec": 2.112, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko006_R.wav", "text": "대부분 세일일 가장 기 판소금 수수로 물론토사들의 이날 얼위에 그시의 현사실내고 노연하는 시산다", "sec": 2.073, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko008_B.wav", "text": "특배에서는 물건을 빨리 배달해 주는 대가로 많은 보수를 마십니다 종전 업무서료 긴급 수리를 위한 산품이나 예비 국 품의 경우에는 시간이 매우 중요합니다", "sec": 2.782, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko008_C0.wav", "text": "택배에사는 물건을 빨리 배달해 주는 대가로 많은 보수를 받습니다 종종 업무서료 긴급 수리를 위한 상품이나 예비 부품의 경우에는 시간이 매우 중요합니다", "sec": 2.511, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko008_N.wav", "text": "그에사는 물건을 빨리 배달해주는 대가로 많은 보수를 마습니다 진은조 법무설료 지의조기를 리한 산수리나 예비국 분리경우에는 시간이 매우 증요다", "sec": 2.613, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko008_R.wav", "text": "특배에서는 의원 빨베아 그는 데가요 많은 곳은 가스가 중종 업고부서요 기주 리예쓴 분이나 예 매리 우에는 지난매우 주었요", "sec": 2.413, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko010_B.wav", "text": "수고기 재품들은 대량 생산된 유사제품들만씀 나지 않을지라도 불도품으로 정해할 수 있을 것입니다", "sec": 2.532, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko010_C0.wav", "text": "수고이 재품들은 대량 생산된 유사제품들만 품 나지 않을지라도 골동품으로 정해할 수 있을 것입니다", "sec": 2.456, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko010_N.wav", "text": "수국에 자품들은 대량 생산된 기사제들 같찬 나지 않을지라도 불속품으로 전할 수 있을 것입니다", "sec": 2.511, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko010_R.wav", "text": "미국이 시들의 배열 생산되는 유사재신 늘과 습날 양시 아는지아고 골동노로석  알 수 쓸습니요", "sec": 2.389, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko012_B.wav", "text": "사지는 물의 양에 따라 대직하거나 물게 될 수 있다", "sec": 1.797, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko012_C0.wav", "text": "카지는 물의 양에 따라 퇴직하거나 물게 될 수 있다", "sec": 1.732, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko012_N.wav", "text": "사해는 물에 양에 따라 게직하거나 금기게 될 수 있 다", "sec": 1.714, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko012_R.wav", "text": "차이는 무리 영자라 게직 하으나 금길 일 수이가", "sec": 1.794, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko014_B.wav", "text": "비수했을 시가 법행관들이 따타나지 않자 간반에 광범이한 약할이 계속되었다고 전해진다", "sec": 2.439, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko014_C0.wav", "text": "비스객들 시가지 법 집은관들이 따타나지 않자 간반에 광범이한 약찰이 계속되었다고 전했습니다", "sec": 2.484, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko014_N.wav", "text": "디집트트 시가 법 집행관객이 따지 나지 않자 간반에 광범이한 약할리 기되었다고 전해진다", "sec": 2.333, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko014_R.wav", "text": "이드 시간실이 버팅은 레일라지않사 가정도 앞으로 현나 아는 지 속되보다고 전해진다", "sec": 2.377, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko016_B.wav", "text": "대부분의 경우 해외 계이어 코스에 등록하면 실제로 고에서 고등교육의 진학할 가능성을 높풀 수 있습니다", "sec": 2.004, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko016_C0.wav", "text": "대부분의 경우 해외 게이어 쿠스에 등록하면 실제로 고급에서 고등교육에 진학할 가능성을 높일 수 있습니다", "sec": 2.044, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko016_N.wav", "text": "대부분의 경우 세외 계어 코스에 등록하면 실제로 고급에서 고등에게 진각할 가능성을  그일 수 있어다", "sec": 2.028, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko016_R.wav", "text": "대부분의 연우 해외 기 호스에 재속하면 실제로 고기 있어 모는 유 예시을 가수 미시시다", "sec": 1.984, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko018_B.wav", "text": "종 진역 장비를 같춘 경체들이 마닥무 진입해 최루가스기하여 수간자들의 코으로 몰여는 었습니다", "sec": 1.791, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko018_C0.wav", "text": "고폭풍 진압 장비를 갖춘 경찰들이 마닥으로 진입해 최루가을를 이용하여 수감자들을 코으로 몰러나습니다", "sec": 1.718, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko018_N.wav", "text": "풍 진력 장비를 갖춘 경체들이 나드물 진트의 최루사체기하연 수번자들의 선으로 묘여놓졌습니다", "sec": 1.698, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko018_R.wav", "text": "고은 지원전 일 낮주 증체들이 마하무 지페 최중가스에 우면 수상자들를 풍론 보러았습니다", "sec": 1.788, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko020_B.wav", "text": "필리핀 정북에 사용된 미국 제국 주 전쟁 비용은 필리핀인 자신들에 의해 지급되였다", "sec": 2.373, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko020_C0.wav", "text": "필리핀 정북에 사용된 미국 제국 주의 전쟁 비용은 필리핀인 자신들에 의해 지급되다", "sec": 2.457, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko020_N.wav", "text": "필리핀 전국에 사용된 미국 질의 전쟁 태요는 플리인 자신들에 의해 지급되였다", "sec": 2.411, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko020_R.wav", "text": "피리시 선목에 사용된 미국 세주의 스진 용은 키키 자신들에 의해 지속 되이다", "sec": 2.478, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko022_B.wav", "text": "경찰에 따르면 사진기자를 힌 차장의 운전자는 성사 고발을 당할 가능성이 났다", "sec": 2.033, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko022_C0.wav", "text": "경찰에 따르면 사진 기자를 진 차장의 운전자는 형사 고발을 당할 가능성이 났다", "sec": 2.144, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko022_N.wav", "text": "경찰에 따르면 사진투자를 진차량의 운전자는 형사 고발을 당할 자성이 났다", "sec": 2.036, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko022_R.wav", "text": "전 세계자리는 사진투자를신 차생에 인전자는 소사 그발을 강할 진성이 날가", "sec": 2.021, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko024_B.wav", "text": "현지 당국은 그 발전소 인근 주민들에게 실뢰 머며 에어컨을 쓰고 수물을 마시지 말라고 정고하고 있다", "sec": 2.836, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko024_C0.wav", "text": "현지 당국은 그 발전소 인근 주민들에게 실뢰 머물며 에어컨을 쓰고 수동물을 맛시지 말라고 경고하고 있다", "sec": 2.791, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko024_N.wav", "text": "현지 단국은 그 발전소 인근 주민들에게 사실내 머면 에어컨을 쓰고 실존물을 맛시지 말라고 경고하고 있다", "sec": 2.731, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko024_R.wav", "text": "현지 도국은 쓴 안전수 있는 지인들에대 신뢰에 머며 애어사 들고 수물을 마씀 말라고 권고하고 니다", "sec": 2.76, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko026_B.wav", "text": "미 시점에서 이라교의 행적이 용파적인 전쟁이나 폭력이 증가하는 것 포은 손돌자 상태를 막을 수 있다는 데 보장은 없다", "sec": 1.597, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko026_C0.wav", "text": "지 시점에서 이라크 행동이 충파적인 전쟁이나 폭력이 증가하는 것 보은 혼돌을 상태를 막을 수 있다는 데 보장은 없다", "sec": 1.618, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko026_N.wav", "text": "미기쯤에에 미라교의 선승이 용파적인 되이나 착력이 증지하면서 늘엔 선셜에 상찰를 나수수 있다는 채 보장은 높다", "sec": 1.722, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko026_R.wav", "text": "이시절 는 력의 동이에 촉파하게 은쟁이나 호르에 놀 사라도 보건 순문에 사는 맞으진다는 데 고자로주다", "sec": 1.71, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko028_B.wav", "text": "동아프리카에 섬들은 아프리카 동부 야산을 따라 인도양에 자리 잡고 있다", "sec": 2.063, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko028_C0.wav", "text": "동아프리카에 섬들은 아프리카 동부 여원을 따라 인도양의 자리 잡고 있다", "sec": 2.039, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko028_N.wav", "text": "공아수리카일 섬들은 아프리카 공부 야에 따라 인구 양에 자리 잡고 있다", "sec": 1.968, "model": "kresnik/wav2vec2-large-xlsr-korean"}
+{"key": "enh_null/ko028_R.wav", "text": "농아도 이사이신들 마프리사 공부이 않는가라 인부량에 달리 법니다", "sec": 1.989, "model": "kresnik/wav2vec2-large-xlsr-korean"}

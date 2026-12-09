@@ -17,7 +17,7 @@ plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 9, 'axes.titlesi
 SYS = ['dfn3', 're_denoise', 're_enhance', 'voicefixer']
 LAB = {'null': 'Null control', 'dfn3': 'DeepFilterNet3', 're_denoise': 'RE denoiser', 're_enhance': 'RE enhancer', 'voicefixer': 'VoiceFixer'}
 COL = {'null': '#9e9e9e', 'dfn3': '#2c7fb8', 're_denoise': '#7fcdbb', 're_enhance': '#d95f0e', 'voicefixer': '#fdae6b'}
-CONDL = {'C0': 'Clean', 'N': 'Noise\n5 dB', 'R': 'Reverb\n0.8 s', 'B': 'Band\n4 kHz'}
+CONDL = {'C0': 'Clean', 'N': 'Noise', 'R': 'Reverb', 'B': 'Band-limited'}
 
 def save(fig, name):
     fig.savefig(os.path.join(OUT, name + '.pdf')); fig.savefig(os.path.join(OUT, name + '.png'), dpi=600); plt.close(fig)
@@ -110,6 +110,7 @@ if __name__ == '__main__':
         fig2(df); fig3(df)
         if 'gate_d' in df: fig4(df)
     print('figures ->', OUT)
+
 
 
 

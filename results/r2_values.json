@@ -1,0 +1,98 @@
+{
+ "matched_tokens_input": {
+  "min": 8,
+  "n_lt5": 0,
+  "n_zero": 0,
+  "median": 27.0
+ },
+ "ref_tokens": {
+  "en": {
+   "median": 23.0,
+   "min": 9
+  },
+  "ko": {
+   "median": 41.5,
+   "min": 20
+  }
+ },
+ "dur_en_us": {
+  "all100_mean": 9.0674,
+  "sub30_mean": 9.216000000000001
+ },
+ "dur_ko_kr": {
+  "all100_mean": 11.2776,
+  "sub30_mean": 11.183999999999997
+ },
+ "sid_overlap_en_ko": 7,
+ "gender_subset": {
+  "en_us": {
+   "FEMALE": 23.0,
+   "MALE": 7.0
+  },
+  "ko_kr": {
+   "MALE": 23.0,
+   "FEMALE": 7.0
+  }
+ },
+ "error_type_delta_altered": {
+  "dfn3": {
+   "delta_sub": 175,
+   "delta_del": 42,
+   "delta_ins": 26,
+   "n": 46
+  },
+  "re_denoise": {
+   "delta_sub": 18,
+   "delta_del": 1,
+   "delta_ins": 4,
+   "n": 9
+  },
+  "re_enhance": {
+   "delta_sub": 1777,
+   "delta_del": 462,
+   "delta_ins": 2034,
+   "n": 142
+  },
+  "voicefixer": {
+   "delta_sub": 511,
+   "delta_del": 84,
+   "delta_ins": 57,
+   "n": 84
+  }
+ },
+ "auc_odd_half": 0.9527111266650625,
+ "prespecified_split_percentile": {
+  "coverage_pct_rank": 99.0,
+  "tau_en_pct_rank": 88.5,
+  "max_cov": 0.6375
+ },
+ "cpu_gpu_label_changes": {
+  "n_output_clips_with_both": 3,
+  "label_changes": 0
+ },
+ "rtf_asr_judge.jsonl": {
+  "device": "cuda",
+  "rtf_median": 0.05528225806451613,
+  "n": 1440
+ },
+ "rtf_asr_gate_small.jsonl": {
+  "device": "cuda",
+  "rtf_median": 0.055462489343563515,
+  "n": 1440
+ },
+ "rtf_asr_gate_base.jsonl": {
+  "device": "cuda",
+  "rtf_median": 0.026484788359788358,
+  "n": 1440
+ },
+ "rt60_measured": {
+  "values": [
+   1.4003426599592854,
+   1.409704349484795,
+   1.41821840429812,
+   1.4145933331955938,
+   1.4045071898276837
+  ],
+  "mean": 1.4094731873530955
+ }
+}
