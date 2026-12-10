@@ -1,0 +1,116 @@
+{
+ "per_input_policies_odd_half": {
+  "input_only": {
+   "n": 120,
+   "flagged": 0.0,
+   "final_er": 0.04817032334467819,
+   "mean_dovrl": 0.0
+  },
+  "always_dfn3": {
+   "n": 120,
+   "flagged": 0.15833333333333333,
+   "final_er": 0.10129518084575664,
+   "mean_dovrl": 0.8318325103590293
+  },
+  "always_re_denoise": {
+   "n": 120,
+   "flagged": 0.025,
+   "final_er": 0.05682743339025261,
+   "mean_dovrl": 0.4113393996364467
+  },
+  "always_re_enhance": {
+   "n": 120,
+   "flagged": 0.5916666666666667,
+   "final_er": 0.49677488090190375,
+   "mean_dovrl": 1.1820219337077538
+  },
+  "always_voicefixer": {
+   "n": 120,
+   "flagged": 0.31666666666666665,
+   "final_er": 0.14701645830120263,
+   "mean_dovrl": 1.0739293734796727
+  },
+  "P1_max_ovrl": {
+   "n": 120,
+   "flagged": 0.5,
+   "final_er": 0.4319357640785269,
+   "mean_dovrl": 1.2092689972348516
+  },
+  "P4_cascade_gate": {
+   "n": 120,
+   "flagged": 0.058333333333333334,
+   "final_er": 0.06558606729396584,
+   "mean_dovrl": 0.6174332397189545
+  },
+  "P5_max_ovrl_among_gate_passing": {
+   "n": 120,
+   "flagged": 0.041666666666666664,
+   "final_er": 0.06257544884427417,
+   "mean_dovrl": 0.6353735578939274
+  },
+  "P6_max_ovrl_if_ovrl_gt3": {
+   "n": 120,
+   "flagged": 0.49166666666666664,
+   "final_er": 0.42308159741186024,
+   "mean_dovrl": 1.1945696414909979
+  }
+ },
+ "abs_ovrl3_output_level_odd": {
+  "coverage": 0.7145833333333333,
+  "flagged_among_accepted": 0.2857142857142857,
+  "base_rate": 0.27291666666666664,
+  "share_input_ovrl_gt3": 0.21666666666666667
+ },
+ "gate_output_level_odd": {
+  "coverage": 0.6145833333333334,
+  "flagged_among_accepted": 0.02711864406779661
+ },
+ "null_false_reject_odd": 0.008333333333333333,
+ "auc_by_cond": {
+  "B": 0.9185860737584876,
+  "C0": 0.7097872340425532,
+  "N": 0.92125,
+  "R": 0.926526105847995
+ },
+ "flag_base_rate_by_cond": {
+  "B": 0.15416666666666667,
+  "C0": 0.020833333333333332,
+  "N": 0.4166666666666667,
+  "R": 0.5791666666666667
+ },
+ "ovrl_levels": {
+  "dfn3": {
+   "in_mean": 2.144294132712535,
+   "out_mean": 2.9672299852737045,
+   "out_gt3": 0.5583333333333333
+  },
+  "null": {
+   "in_mean": 2.144294132712535,
+   "out_mean": 2.156357781121545,
+   "out_gt3": 0.22083333333333333
+  },
+  "re_denoise": {
+   "in_mean": 2.144294132712535,
+   "out_mean": 2.55099771811208,
+   "out_gt3": 0.42083333333333334
+  },
+  "re_enhance": {
+   "in_mean": 2.144294132712535,
+   "out_mean": 3.330006479711938,
+   "out_gt3": 0.975
+  },
+  "voicefixer": {
+   "in_mean": 2.144294132712535,
+   "out_mean": 3.2074724796938012,
+   "out_gt3": 0.8708333333333333
+  }
+ },
+ "w2v_label_policy_even": {
+  "n": 480,
+  "base_rate": 0.5041666666666667,
+  "coverage": 0.525,
+  "flagged_among_accepted": 0.23412698412698413,
+  "recall": 0.756198347107438,
+  "note": "tau calibrated on the even half (same utterances): in-sample for calibration, independent labels"
+ }
+}
